@@ -1,0 +1,356 @@
+================================================================================
+Khit Thit - Common Faults & Chat Bot KB (2026)
+Sheet 1: Khit Thit Phone Repair - Common Faults & Chat Bot KB (2026)
+================================================================================
+
+| Category | Brand & Model Group | Fault Code / ID | Common Fault / Symptom (ဖုန်းချို့ယွင်းချက်) | Root Cause (ဖြစ်ပွားရသည့်အကြောင်းရင်း) | Repair Solution Summary (ပြင်ဆင်နည်းအကျဉ်း) | Est. Repair Time | Customer Chat Bot Reply Template (ဖောက်သည်ပြန်ဖြေရန်) |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| Hardware | Apple (iPhone Series) | HW-01 | No Power / Sudden Dead (ပါဝါလုံးဝမတက်ခြင်း) | Main Power IC (PMIC) short / Tristar-Hydra Charging IC ပျက်ခြင်း သို့မဟုတ် Battery လျှော့ကျခြင်း | DC Power Supply ဖြင့် Current ဆွဲအားစစ်ဆေးခြင်း -> Short ဖြစ်နေသော Capacitor/IC ကို ရှာဖွေလဲလှယ်ခြင်း | 1 - 3 Hours | iPhone ပါဝါမတက်တဲ့ပြဿနာအတွက် အရင်ဆုံး Battery နဲ့ Charging IC ပိုင်းကို စစ်ဆေးပေးပါမယ်ခင်ဗျ။ ဆိုင်မှာ ၁၅ မိနစ်ခန့် အခမဲ့ စစ်ဆေးပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Apple (iPhone Series) | HW-02 | Charging Issue / Not Charging (အားမဝင်ခြင်း) | Charging Port (Flex) ချောင်ခြင်း / ဖုန်ဝင်ခြင်း သို့မဟုတ် U2/Hydra Charging IC ပျက်ခြင်း | Charging Port သန့်ရှင်းရေးလုပ်ခြင်း -> Charging Flex အသစ်လဲခြင်း သို့မဟုတ် Charging IC လဲလှယ်ခြင်း | 45 Mins - 2 Hours | အားမဝင်တဲ့ပြဿနာက အားသွင်းပေါက် (Charging Port) ချောင်တာ ဖြစ်နိုင်သလို Charging IC ကြောင့်လည်း ဖြစ်နိုင်ပါတယ်ခင်ဗျ။ စစ်ဆေးပြီး အသက်သာဆုံးနည်းနဲ့ ပြင်ဆင်ပေးပါမယ်။ |
+| Hardware | Apple (iPhone Series) | HW-03 | No Service / Searching... (လိုင်းပျောက်ခြင်း / Searching ပြနေခြင်း) | Baseband IC ခဲလွတ်ခြင်း / Sandwich Board Layer ပြတ်ခြင်း (iPhone X နှင့်အထက်) | Board အလွှာခွဲ၍ Reballing ပြန်လုပ်ခြင်း သို့မဟုတ် Baseband Power IC ပြန်လည်ပြုပြင်ခြင်း | 2 - 4 Hours | iPhone လိုင်းပျောက်ပြီး Searching ဖြစ်နေတာက Baseband ပိုင်းကြောင့် အဖြစ်များပါတယ်ခင်ဗျ။ Data မပျက်ဘဲ ပြန်ကောင်းအောင် ပြုပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | Apple (iPhone Series) | HW-04 | Face ID Not Available (Face ID အလုပ်မလုပ်ခြင်း) | ရေဝင်ခြင်း / ပြုတ်ကျခြင်းကြောင့် Dot Projector သို့မဟုတ် Flood Illuminator ပျက်ခြင်း | Tag-on Flex ဖြင့် Dot Projector Data ကူးပြောင်းခြင်း နှင့် IC အစားထိုးပြုပြင်ခြင်း | 1 - 2 Hours | Face ID ပျက်တာကို အစိတ်အပိုင်းအသစ်နဲ့ Data ပြန်ကူးပြီး မူလအတိုင်း အလုပ်ပြန်လုပ်အောင် ပြင်ဆင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Apple (iPhone Series) | HW-05 | Green / White Screen (Display အစိမ်း/အဖြူရောင် ဖြစ်ခြင်း - 13/14 Pro Series) | ပြုတ်ကျခြင်း သို့မဟုတ် Update တင်ပြီးနောက် Display Flex အပူလွန်ကဲပြီး လိုင်းပြတ်ခြင်း | Display Flex ပေါ်ရှိ ပျက်စီးနေသော လမ်းကြောင်းကို Jumper ကြိုးဆက်ခြင်း (သို့) မှန်အသစ်လဲခြင်း | 1 - 2 Hours | iPhone 13/14 Pro series တွေမှာ ဖြစ်တတ်တဲ့ Screen အစိမ်း/အဖြူ ဖြစ်တာကို မှန်အသစ်လဲစရာမလိုဘဲ Jumper ဆက်ပြီး သက်သာတဲ့ဈေးနဲ့ ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Samsung (Galaxy A/S/Note Series) | HW-06 | No Display / Black Screen (ပါဝါလာပြီး အရုပ်မပေါ်ခြင်း) | ပြုတ်ကျခြင်းကြောင့် OLED Display ကွဲခြင်း သို့မဟုတ် Display Connector လွတ်ခြင်း | Display Connector ပြန်တပ်စစ်ဆေးခြင်း -> ပျက်စီးပါက OLED/Service Pack မှန်အသစ်လဲလှယ်ခြင်း | 45 Mins - 1 Hour | ဖုန်းမြည်သံကြားရပြီး Screen မည်းနေတာက မှန်ပိုင်း (Display) ထိခိုက်သွားတာ ဖြစ်နိုင်ပါတယ်ခင်ဗျ။ ဆိုင်မှာ မှန်အစမ်းတပ်ပြီး စစ်ဆေးပေးနိုင်ပါတယ်။ |
+| Hardware | Samsung (Galaxy A/S/Note Series) | HW-07 | Moisture Detected / Charging Blocked (ရေငွေ့မိကြောင်းပြပြီး အားသွင်းမရခြင်း) | Charging Sub-board ဆားပေါက်ခြင်း သို့မဟုတ် Thermistor Sensor ပျက်ခြင်း | Charging Sub-board အသစ်လဲလှယ်ခြင်း သို့မဟုတ် Sub-board ပေါ်ရှိ ပျက်စီးနေသော Sensor ဖြုတ်လဲခြင်း | 30 - 60 Mins | အားသွင်းပေါက်ထဲ ရေငွေ့/အစိုဓာတ်ဝင်လို့ Sensor က အားသွင်းတာကို ပိတ်ထားတာပါခင်ဗျ။ အောက်ပိုင်း Charging Board လဲလိုက်ရင် အမြန်ပြန်ကောင်းပါတယ်။ |
+| Hardware | Samsung (Galaxy A/S/Note Series) | HW-08 | Auto Restart / Logo Hang (Samsung Logo တွင် ရပ်နေခြင်း - A50/A51/M31) | CPU နှင့် RAM ခဲလွတ်ခြင်း (Dry Solder Joint) | CPU နှင့် RAM ကို ဖြုတ်၍ Reballing ပြန်လည်ပြုပြင်ခြင်း (Data မပျက်ပါ) | 2 - 4 Hours | Samsung A50/A51/M31 မော်ဒယ်တွေမှာ Logo ရပ်ပြီး Restart ကျတာက CPU ခဲလွတ်တာကြောင့် အဖြစ်များပါတယ်။ Data လုံးဝမပျက်ဘဲ Reballing လုပ်ပြီး ပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | Xiaomi / Redmi / POCO | HW-09 | Dead Boot after Update / No Power (POCO M3 / Redmi 9T ပါဝါသေခြင်း) | Power Management ပိုင်းရှိ RF/PMIC Shield အောက်မှ Capacitor / IC ပျက်ခြင်း | သက်ဆိုင်ရာ IC/Capacitor ကို ဖြုတ်လဲခြင်း နှင့် Power IC ပြန်လည်ပြုပြင်ခြင်း | 1 - 2 Hours | Redmi 9T နဲ့ POCO M3 တွေမှာ ပါဝါပိတ်ပြီး ပြန်မတက်တော့တဲ့ ပြဿနာက နာမည်ကြီးပါတယ်။ ဆိုင်မှာ စိတ်ချရအောင် ပြန်ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Xiaomi / Redmi / POCO | HW-10 | No Sound / Mic Not Working / Camera Dead (Poco X3 Pro CPU Issue) | အပူလွန်ကဲခြင်းကြောင့် CPU ခဲလွတ်ခြင်း | CPU Reballing ပြန်လည်ပြုပြင်ခြင်း | 2 - 4 Hours | POCO X3 Pro မှာ အသံပျောက်တာ၊ ကင်မရာမရတာနဲ့ ပါဝါသေတာတွေက CPU အပူလွန်ပြီး ခဲလွတ်တာကြောင့်ပါ။ CPU Reballing လုပ်ပြီး ပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | Xiaomi / Redmi / POCO | HW-11 | Battery Swollen / Fast Drain (ဘက်ထရီဖောင်းခြင်း / အားအကုန်မြန်ခြင်း) | ဘက်ထရီသက်တမ်းကုန်ခြင်း သို့မဟုတ် အားသွင်းရင်း ဂိမ်းဆော့ခြင်း | Original/High-Capacity ဘက်ထရီအသစ် လဲလှယ်ခြင်း | 30 Mins | ဘက်ထရီဖောင်းနေရင် နောက်ဖုံးကွာတာနဲ့ မှန်ကိုဖိမိပြီး မှန်ကွဲတာအထိ ဖြစ်တတ်လို့ မိနစ် ၃၀ အတွင်း ဘက်ထရီအသစ် အမြန်လဲလှယ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | OPPO / Realme / Vivo | HW-12 | Touch Screen Not Working / Ghost Touch (Touch ဆွဲမရခြင်း / အလိုလိုနှိပ်မိခြင်း) | မှန်ကွဲခြင်း / ရေဝင်ခြင်း သို့မဟုတ် Touch IC ပျက်ခြင်း | မှန်အသစ် (LCD/OLED) လဲလှယ်ခြင်း သို့မဟုတ် Touch လမ်းကြောင်း စစ်ဆေးပြုပြင်ခြင်း | 45 Mins - 1.5 Hours | Touch ဆွဲမရတာနဲ့ သူ့အလိုလို လျှောက်နှိပ်နေတာက မှန်အတွင်းပိုင်း ထိခိုက်သွားတာကြောင့်ပါခင်ဗျ။ အရည်အသွေးကောင်းတဲ့ မှန်အသစ်နဲ့ လဲလှယ်ပေးနိုင်ပါတယ်။ |
+| Hardware | OPPO / Realme / Vivo | HW-13 | Fake Charging / Slow Charging (အားဝင်ပုံပြပြီး ရာခိုင်နှုန်းမတက်ခြင်း) | Charging IC ပျက်ခြင်း သို့မဟုတ် Battery Connector လမ်းကြောင်းပြတ်ခြင်း | Charging IC အသစ်လဲလှယ်ခြင်း နှင့် Board ပေါ်ရှိ Charging လမ်းကြောင်း ပြန်ဆက်ခြင်း | 1 - 2 Hours | အားသွင်းပုံပြနေပေမဲ့ ရာခိုင်နှုန်းမတက်ဘဲ ကျနေတာက Charging IC ပိုင်း ချို့ယွင်းတာကြောင့်ပါခင်ဗျ။ ဆိုင်မှာ စစ်ဆေးပြုပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | All Brands (General) | HW-14 | Water Damage / Liquid Spill (ရေဝင်ခြင်း / ရေထဲပြုတ်ကျခြင်း) | Board ပေါ်တွင် ရေဝင်ပြီး ဆားပေါက်ခြင်း (Corrosion) နှင့် Short ဖြစ်ခြင်း | ဘက်ထရီကြိုးအမြန်ဖြုတ်ခြင်း -> Ultrasonic Cleaner ဖြင့် ဆေးကြောခြင်း -> Short ဖြစ်နေသော အစိတ်အပိုင်းများ လဲလှယ်ခြင်း | 2 - 5 Hours | ဖုန်းရေဝင်သွားရင် ပါဝါလုံးဝမဖွင့်ဘဲ အားမသွင်းဘဲ ဆိုင်ကို အမြန်ဆုံးယူလာပေးပါခင်ဗျ။ ရေဆေးသန့်စင်ပြီး Board မပျက်စီးအောင် ကယ်တင်ပေးပါမယ်။ |
+| Hardware | All Brands (General) | HW-15 | Broken Back Glass / Bent Frame (နောက်ဖုံးကွဲခြင်း / ဘော်ဒီကောက်ခြင်း) | ပြုတ်ကျခြင်း သို့မဟုတ် ဖိမိခြင်း | Laser စက် (သို့) အပူပေးစက်ဖြင့် နောက်ဖုံးခွာ၍ အသစ်လဲလှယ်ခြင်း နှင့် Frame ပြန်လည်တည့်မတ်ခြင်း | 1 - 2 Hours | နောက်ဖုံးမှန်ကွဲတာနဲ့ ဘော်ဒီကောက်သွားတာတွေကို မူလအတိုင်း သပ်သပ်ရပ်ရပ် ပြန်ဖြစ်အောင် အသစ်လဲလှယ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad) | SW-01 | iPhone Disabled / Security Lockout (Passcode မှားနှိပ်မိ၍ ဖုန်းပိတ်သွားခြင်း) | Screen Passcode အကြိမ်ကြိမ် မှားယွင်းရိုက်နှိပ်မိခြင်း | DFU/Recovery Mode ဝင်၍ iTunes / 3uTools ဖြင့် Latest iOS Firmware ပြန်လည်တင်ခြင်း (Data ပျက်ပါမည်) | 45 Mins - 1 Hour | Passcode မှားလို့ ဖုန်းပိတ်သွားရင် Firmware ပြန်တင်ပြီး ပြန်ဖွင့်ပေးလို့ရပါတယ်ခင်ဗျ။ (မိမိ၏ Apple ID နှင့် Password ကိုတော့ ပြန်ထည့်ပေးရပါမယ်ခင်ဗျ)။ |
+| Software | Apple (iPhone / iPad) | SW-02 | Apple ID / iCloud Activation Lock (iCloud အကောင့်မေ့ခြင်း) | Reset ချပြီးနောက် မူလ Apple ID/Password မမှတ်မိခြင်း | တရားဝင် ဝယ်ယူထားကြောင်း အထောက်အထားရှိပါက Apple Support မှတစ်ဆင့် ဖြုတ်ခြင်း (သို့) မော်ဒယ်အလိုက် Bypass ဝန်ဆောင်မှုစစ်ဆေးခြင်း | 1 - 24 Hours | iCloud အကောင့်မေ့နေရင် ဖုန်းမော်ဒယ်နဲ့ iOS version ပေါ်မူတည်ပြီး ဖြုတ်လို့ရ/မရ စစ်ဆေးပေးနိုင်ပါတယ်ခင်ဗျ။ ဖုန်းမော်ဒယ်လေး ပြောပြပေးပါဦး။ |
+| Software | Apple (iPhone / iPad) | SW-03 | Stuck on Apple Logo / Bootloop (ပန်းသီးလိုဂိုတွင် ရပ်နေခြင်း) | Storage ပြည့်နေခြင်း သို့မဟုတ် iOS Update တင်ရာတွင် Error တက်ခြင်း | 3uTools ဖြင့် Retain User's Data option ကိုသုံး၍ Firmware ပြန်တင်ခြင်း (Data မပျက်အောင် ကြိုးစားပေးခြင်း) | 45 Mins - 1.5 Hours | Storage ပြည့်လို့ ဒါမှမဟုတ် Update မအောင်မြင်လို့ Apple Logo မှာ ရပ်နေတာဆိုရင် အထဲက Data တွေ မပျက်အောင် အတတ်နိုင်ဆုံး ထိန်းသိမ်းပြီး ပြန်ဖွင့်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Samsung (Android) | SW-04 | Google FRP Lock (Factory Reset ချပြီး Google အကောင့်တောင်းခြင်း) | ဖုန်းထဲမှ Google Account မဖျက်ဘဲ Reset ချမိခြင်း | MTP Mode / EDL Mode သို့မဟုတ် Samsung Server/Tool များအသုံးပြု၍ FRP Lock ဖြုတ်ပေးခြင်း | 20 - 45 Mins | Reset ချပြီး အရင် Google Account ပြန်တောင်းနေတာကို မိနစ်ပိုင်းအတွင်း အကောင့်အသစ်ပြန်သုံးလို့ရအောင် ဖြုတ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Samsung (Android) | SW-05 | Auto Restart / System Crash / Hang (ဖုန်းလေးခြင်း / ဆော့ဝဲလ်ကြောင်ခြင်း) | System File ပျက်စီးခြင်း သို့မဟုတ် Malware/App အမှားများဝင်ခြင်း | Odin Tool ဖြင့် Official 4-File Firmware အသစ်ပြန်လည်ရေးသားခြင်း | 45 Mins - 1 Hour | ဖုန်းအရမ်းလေးနေတာ၊ App တွေ သူ့အလိုလိုပိတ်သွားတာတွေအတွက် Official Firmware အသစ်ပြန်တင်ပေးလိုက်ရင် ဖုန်းအသစ်အတိုင်း ပြန်သွက်သွားပါမယ်ခင်ဗျ။ |
+| Software | Xiaomi / Redmi / POCO | SW-06 | Mi Account Lock (This Device is Locked) | Reset ချပြီးနောက် မူလ Mi Account Password မမှတ်မိခြင်း | တရားဝင် Server Unlock ဖြင့် အပြီးအပိုင်ဖြုတ်ခြင်း (သို့) EDL/BROM Mode မှတစ်ဆင့် Bypass ပြုလုပ်ခြင်း | 30 Mins - 24 Hours | Mi Account Lock ကျနေတာကို မော်ဒယ်အလိုက် အပြီးအပိုင်ဖြုတ်တာဖြစ်ဖြစ်၊ Bypass လုပ်တာဖြစ်ဖြစ် စိတ်ချရအောင် ဆောင်ရွက်ပေးနေပါတယ်ခင်ဗျ။ |
+| Software | Xiaomi / Redmi / POCO | SW-07 | NV Data is Corrupted / System Destroyed (Recovery Mode ပြန်ပြန်ကျခြင်း) | Firmware အမှားတင်မိခြင်း သို့မဟုတ် Modem/Baseband File ပျက်စီးခြင်း | Engineering Firmware တင်၍ IMEI/NV Data ပြန်လည်ပြုပြင်ခြင်း နှင့် Global ROM ပြန်တင်ခြင်း | 1 - 2 Hours | စက်ဖွင့်လိုက်တာနဲ့ NV Data is Corrupted ဒါမှမဟုတ် System has been destroyed ဆိုပြီး တက်နေရင် Software ပိုင်း ပြန်ပြင်ပေးလို့ရပါတယ်ခင်ဗျ။ |
+| Software | Xiaomi / Redmi / POCO | SW-08 | China ROM to Global ROM / Google Play Install (တရုတ်ဗားရှင်းမှ Global ပြောင်းခြင်း) | China Version ဖုန်းဖြစ်၍ Google Play Store နှင့် မြန်မာစာ အဆင်မပြေခြင်း | Bootloader Unlock လုပ်၍ Global ROM ပြောင်းတင်ခြင်း (သို့) Google Service များ စနစ်တကျ သွင်းပေးခြင်း | 45 Mins - 2 Hours (Unlock ပြီးပါက) | တရုတ်ဗားရှင်းဖုန်းတွေမှာ Google Play Store မပါတာ၊ Notification နောက်ကျတာတွေအတွက် Google Service သွင်းပေးတာ ဒါမှမဟုတ် Global ROM ပြောင်းပေးတာ လုပ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | OPPO / Realme / Vivo | SW-09 | Screen Lock / Password Forgotten (စကားဝှက်မေ့ခြင်း) | ဖုန်း Lock Password / Pattern မေ့သွားခြင်း | Qualcomm EDL (9008) သို့မဟုတ် MediaTek BROM Mode မှတစ်ဆင့် Format Userdata ပြုလုပ်ခြင်း (Data ပျက်ပါမည်) | 20 - 45 Mins | OPPO / Vivo / Realme ဖုန်းတွေ စကားဝှက်မေ့သွားရင် ဆိုင်မှာ မိနစ် ၃၀ အတွင်း Lock ပြန်ဖြုတ်ပေးနိုင်ပါတယ်ခင်ဗျ။ (ဖုန်းထဲက Data တွေတော့ ပျက်ပါမယ်ခင်ဗျ)။ |
+| Software | OPPO / Realme / Vivo | SW-10 | Demo Mode Removal (ဆိုင်ပြပစ္စည်း Demo စာတန်းဖြုတ်ခြင်း) | Demo Unit ဖုန်းဖြစ်နေ၍ အားသွင်းတိုင်း Video များပေါ်နေခြင်း / Reset ချမရခြင်း | Unlock Tool / Official Firmware ဖြင့် Demo Mode ဖျက်၍ Normal Retail Firmware ပြောင်းတင်ခြင်း | 30 - 60 Mins | ဖုန်းမှာ Demo စာတန်းပေါ်နေပြီး ပုံမှန်ဖုန်းလို သုံးရခက်နေတာကို Demo Mode ဖြုတ်ပြီး သာမန်ဖုန်းအတိုင်း ဖြစ်အောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | All Android Brands | SW-11 | Adware / Pop-up Virus Removal (ကြော်ငြာများ အလိုလိုတက်နေခြင်း) | ပြင်ပ APK များ မှားယွင်းဒေါင်းလုဒ်ဆွဲမိခြင်း | ဖုံးကွယ်နေသော Malware App များကို ADB / Settings မှတစ်ဆင့် ရှာဖွေဖျက်သိမ်းခြင်း နှင့် Browser သန့်ရှင်းခြင်း | 20 - 30 Mins | ဖုန်းသုံးနေရင်း ကြော်ငြာတွေ အလိုလိုပေါ်လာတာက Virus App ဝင်နေတာကြောင့်ပါခင်ဗျ။ Data မပျက်ဘဲ ကြော်ငြာ App တွေကို အမြစ်ပြတ် ရှင်းထုတ်ပေးနိုင်ပါတယ်။ |
+| Software | All Android Brands | SW-12 | IMEI Null / Unknown Baseband (Software ကြောင့် လိုင်းပျောက်ခြင်း) | Software Update မှားခြင်း သို့မဟုတ် Reset ချရာတွင် EFS/NV Partition ပျက်စီးခြင်း | Diag Port ဖွင့်၍ QCN / NV Backup File ပြန်လည်ရေးသားခြင်း နှင့် IMEI Repair ပြုလုပ်ခြင်း | 1 - 2 Hours | Software Update တင်ပြီးမှ SIM ကတ်မဖတ်တော့ဘဲ IMEI ပျောက်သွားတာဆိုရင် Software ကနေ IMEI ပြန်ရေးပေးလို့ရပါတယ်ခင်ဗျ။ |
+| Hardware | Apple (iPhone Series) | HW-16 | 3-Minute Auto Restart / Panic Full Log (၃ မိနစ်တစ်ခါ အလိုလို Restart ကျခြင်း) | Charging Port Flex (Thermistor Sensor), Power/Volume Flex, Proximity Sensor သို့မဟုတ် Battery Data Line ချို့ယွင်းခြင်း | Settings > Analytics > Panic-full Log ကို ဖတ်၍ Error Code အတိအကျရှာဖွေပြီး သက်ဆိုင်ရာ Flex/Sensor အစိတ်အပိုင်း လဲလှယ်ခြင်း | 1 - 2 Hours | iPhone က ၃ မိနစ်တစ်ခါ အလိုလို Restart ကျနေတာက Panic Log စစ်လိုက်ရင် ဘယ်အစိတ်အပိုင်း (Charging Flex/Sensor) ပျက်နေလဲ အတိအကျသိနိုင်ပါတယ်ခင်ဗျ။ ဆိုင်မှာ စစ်ဆေးပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | Apple (iPhone Series) | HW-17 | Unknown Part / Battery Health "--" / True Tone Missing (အစိတ်အပိုင်းလဲပြီး Warning တက်ခြင်း) | Screen, Battery သို့မဟုတ် Camera လဲလှယ်ရာတွင် မူလ Serial Data (EEPROM/BMS) မကူးပြောင်းမိခြင်း | Programmer (JCID/QianLi) ဖြင့် True Tone Data ပြန်ကူးပေးခြင်း နှင့် Battery BMS Spot Welding ပြုလုပ်၍ 100% Health ပြန်ပေါ်အောင် ဆောင်ရွက်ခြင်း | 45 Mins - 1.5 Hours | မှန်ဒါမှမဟုတ် ဘက်ထရီလဲပြီး True Tone ပျောက်နေတာ၊ Battery Health မပြတာတွေကို Programmer နဲ့ Data ပြန်ကူးပြီး မူလအတိုင်း ပြန်ပေါ်အောင် လုပ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Apple (iPhone Series) | HW-18 | Wi-Fi / Bluetooth Greyed Out (Wi-Fi ခလုတ် မှိန်နေပြီး ဖွင့်မရခြင်း) | ပြုတ်ကျခြင်း သို့မဟုတ် အပူလွန်ကဲခြင်းကြောင့် Wi-Fi IC ခဲလွတ်ခြင်း/ပျက်ခြင်း (သို့) Sandwich Board လိုင်းပြတ်ခြင်း | Wi-Fi IC ကို ဖြုတ်၍ Reballing/အသစ်လဲလှယ်ခြင်း နှင့် NAND တွင် Wi-Fi Unbind ပြုလုပ်ခြင်း | 2 - 4 Hours | iPhone မှာ Wi-Fi ခလုတ် မှိန်နေပြီး ဖွင့်မရတာက Wi-Fi IC ပိုင်း ချို့ယွင်းတာကြောင့်ပါခင်ဗျ။ Board ပိုင်း စစ်ဆေးပြီး Data မပျက်ဘဲ ပြန်ပြင်ပေးနိုင်ပါတယ်။ |
+| Hardware | Apple (iPhone Series) | HW-19 | Audio IC / Speaker Greyed Out / Voice Memo Not Working (ဖုန်းပြောရာတွင် အသံမကြား/မထွက်ခြင်း) | Audio Codec IC ခဲလွတ်ခြင်း သို့မဟုတ် Board အောက်ခြေ Audio လမ်းကြောင်းပြတ်ခြင်း | Audio IC ဖြုတ်၍ ပျက်နေသော Pad လမ်းကြောင်းများ Jumper ပြန်ဆက်ပြီး IC ပြန်ကပ်ခြင်း | 1.5 - 3 Hours | ဖုန်းပြောရင် Speaker ခလုတ်မှိန်နေတာ၊ Voice Memo သွင်းမရတာတွေက Audio IC ကြောင့် အဖြစ်များပါတယ်။ ဆိုင်မှာ စိတ်ချရအောင် ပြန်ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Hardware | Apple (iPhone Series) | HW-20 | Camera Black Screen / Shaking / Flashlight Not Working (ကင်မရာမည်းနေခြင်း / တုန်နေခြင်း) | ပြုတ်ကျခြင်းကြောင့် Camera OIS Lens ပျက်ခြင်း သို့မဟုတ် Camera Power IC / Connector ချို့ယွင်းခြင်း | Camera Module အသစ်စမ်းသပ်လဲလှယ်ခြင်း (သို့) Board ပေါ်ရှိ Camera Voltage လမ်းကြောင်း ပြန်လည်ပြုပြင်ခြင်း | 45 Mins - 2 Hours | iPhone ကင်မရာဖွင့်ရင် မည်းနေတာ၊ ပုံတုန်နေတာနဲ့ Flash မီးမလင်းတာတွေကို ကင်မရာအသစ်လဲတာဖြစ်ဖြစ်၊ Board လမ်းကြောင်းပြင်တာဖြစ်ဖြစ် စစ်ဆေးပြုပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 5.0 - 8.1 (Legacy) | SW-13 | Play Services / Play Store Stopped & App Incompatible (Play Store ဖွင့်မရ / App အသစ်များ သွင်းမရခြင်း) | Android Version နိမ့်နေခြင်း၊ Google Play Services ဟောင်းနေခြင်း နှင့် SSL Security Certificate သက်တမ်းကုန်ခြင်း | Play Services / WebView ကို သင့်တော်သော APK ဗားရှင်း ပြန်သွင်းခြင်း၊ Cache/Data ရှင်းခြင်း သို့မဟုတ် Updated Stock ROM စစ်ဆေးတင်ပေးခြင်း | 20 - 45 Mins | Android ဗားရှင်းနိမ့်တဲ့ ဖုန်းတွေမှာ Play Store ဖွင့်မရတာ၊ App အသစ်တွေ သွင်းမရတာ ဖြစ်တတ်ပါတယ်ခင်ဗျ။ ဗားရှင်းနဲ့ ကိုက်ညီတဲ့ Google Service နဲ့ App တွေ ပြန်သွင်းပေးနိုင်ပါတယ်။ |
+| Software | Android 5.0 - 8.1 (Legacy) | SW-14 | Legacy FRP Lock & Account Bypass (Android 5-8 Google Account Lock ကျခြင်း) | Google Account မဖြုတ်ဘဲ Factory Reset ချမိခြင်း (FRP Protection စတင်ပါဝင်သော ဗားရှင်းများ) | ADB / TalkBack / Browser Shortcut သို့မဟုတ် FRP Bypass APK / SP Flash / EDL Tool ဖြင့် Google Account Lock ဖြုတ်ပေးခြင်း | 15 - 30 Mins | Android 5 မှ 8 ဖုန်းတွေမှာ Reset ချပြီး Google Account တောင်းနေရင် မိနစ် ၁၅-၃၀ အတွင်း အမြန်ပြန်ဖြုတ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 9 - 11 (Mid-Gen) | SW-15 | DM-Verity Corruption / Red State / Orange State (စက်ဖွင့်တိုင်း Warning စာတန်းတက်ပြီး Boot မတက်ခြင်း) | System Partition ပြောင်းလဲသွားခြင်း၊ Root/Update မအောင်မြင်ခြင်း သို့မဟုတ် vbmeta Verification မကိုက်ညီခြင်း | Fastboot / BROM / EDL မှတစ်ဆင့် Official Stock Firmware နှင့် vbmeta File ပြန်လည်ရေးသားခြင်း | 30 - 60 Mins | ဖုန်းဖွင့်လိုက်တာနဲ့ DM-Verity / Red State စာတန်းတက်ပြီး ရပ်နေတာက System ဖိုင်ပျက်သွားလို့ပါခင်ဗျ။ Official Firmware ပြန်တင်ပြီး ပြင်ပေးနိုင်ပါတယ်။ |
+| Software | Android 9 - 11 (Mid-Gen) | SW-16 | Android System WebView Crash / Apps Keep Stopping (App များ ဝင်လိုက်တိုင်း ပြန်ထွက်ခြင်း) | Android System WebView သို့မဟုတ် Chrome Update ချို့ယွင်းခြင်း နှင့် System Cache Conflict ဖြစ်ခြင်း | WebView Update ကို Uninstall/Re-update လုပ်ခြင်း၊ ADB ဖြင့် Conflict ဖြစ်သော Package များ ရှင်းလင်းခြင်း | 15 - 30 Mins | App တွေ ဖွင့်လိုက်တိုင်း Keep Stopping ပြပြီး ပြန်ထွက်နေတာက System WebView ပြဿနာကြောင့်ပါခင်ဗျ။ Data လုံးဝမပျက်ဘဲ မိနစ်ပိုင်းအတွင်း ပြင်ပေးနိုင်ပါတယ်။ |
+| Software | Android 9 - 11 (Mid-Gen) | SW-17 | Anti-Rollback (ARB) Brick / Downgrade Dead Boot (ဗားရှင်းချမိ၍ ပါဝါသေခြင်း) | Security Patch မြင့်နေချိန် Firmware ဗားရှင်းနိမ့် (Downgrade) မှားတင်မိခြင်း (Anti-Rollback Trigger) | EDL 9008 / MTK BROM Auth Tool ဖြင့် ကိုက်ညီသော Latest/Same Rollback Index Firmware ပြန်တင်ခြင်း | 45 Mins - 1.5 Hours | Software ဗားရှင်းမှားတင်မိလို့ စက်မတက်တော့တာကို မော်ဒယ်နဲ့ ကိုက်ညီတဲ့ Official Firmware ပြန်တင်ပြီး ပြန်ကောင်းအောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 12 - 13 (Modern) | SW-18 | High-Security FRP Lock (Browser / TalkBack Shortcut ပိတ်သွားသော FRP Lock) | Google Security Patch မြင့်လာ၍ ပုံမှန် Shortcut များ ပိတ်ထားခြင်း နှင့် Test Mode / ADB ပိတ်ထားခြင်း | Test Point (EDL 9008) / Preloader-BROM Mode သို့မဟုတ် Brand-Specific Server/ISP Tool များဖြင့် FRP ဖြုတ်ပေးခြင်း | 30 Mins - 1 Hour | Android 12 နဲ့ 13 ဖုန်းတွေက Security ပိုမြင့်ပေမဲ့ ဆိုင်မှာ Professional Tool တွေနဲ့ စိတ်ချရအောင် FRP Lock ဖြုတ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 12 - 13 (Modern) | SW-19 | Fastbootd / Recovery Loop after OTA Update (Update တင်ပြီး Recovery/Fastboot ထဲ ပြန်ပြန်ရောက်ခြင်း) | A/B Seamless Update Slot ပြောင်းရာတွင် Error တက်ခြင်း သို့မဟုတ် Dynamic Partition (Super.img) ပျက်စီးခြင်း | Active Slot (A/B) စစ်ဆေးပြောင်းလဲခြင်း သို့မဟုတ် Official Full ROM (Super Partition) ကို ပြန်လည် Flash လုပ်ခြင်း | 45 Mins - 1.5 Hours | Update တင်ပြီးမှ Recovery Mode ဒါမှမဟုတ် Fastboot မှာ ပိတ်မိနေရင် System Slot ပြန်ညှိပေးတာ ဒါမှမဟုတ် Firmware အပြည့်ပြန်တင်ပြီး ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 12 - 13 (Modern) | SW-20 | Phantom Process Killer / Background App Force Close & Heating (Update ပြီး ဖုန်းပူပြီး App များ ပိတ်သွားခြင်း) | Android 12/13 Memory Management နှင့် Update ပြီးနောက် App Optimization / Cache မညီညွတ်ခြင်း | ADB ဖြင့် Background Process Optimization ပြုလုပ်ခြင်း၊ System Cache ရှင်းခြင်း နှင့် Bug Fix Patch Update တင်ခြင်း | 30 - 45 Mins | Update တင်ပြီးမှ ဖုန်းပူတာ၊ ဘက်ထရီအကုန်မြန်တာနဲ့ App တွေ ပိတ်ပိတ်သွားတာကို System Optimization ပြန်လုပ်ပြီး ပြေလည်အောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 14 - 16+ (Latest OS) | SW-21 | 32-bit APK Blocked / App Not Installed (Android 14-16 တွင် ပြင်ပ APK များ သွင်းမရခြင်း) | Android 14 နှင့်အထက်တွင် 32-bit App များနှင့် Target SDK နိမ့်သော APK များကို System က ပိတ်ပင်ထားခြင်း (Restricted Settings) | 64-bit (arm64-v8a) ဗားရှင်း App များ ရှာဖွေသွင်းပေးခြင်း သို့မဟုတ် ADB (--bypass-low-target-sdk-block) ဖြင့် စနစ်တကျ သွင်းပေးခြင်း | 15 - 30 Mins | Android 14/15/16 ဖုန်းအသစ်တွေမှာ App ဟောင်းတွေ သွင်းမရတာက 64-bit စနစ်သစ်ကြောင့်ပါခင်ဗျ။ ကိုက်ညီတဲ့ ဗားရှင်း ဒါမှမဟုတ် ADB နည်းနဲ့ သွင်းပေးလို့ရပါတယ်။ |
+| Software | Android 14 - 16+ (Latest OS) | SW-22 | Upgraded FRP & Theft Protection Lock (နောက်ဆုံးပေါ် Security Lock ကျခြင်း) | Android 14/15/16 တွင် Offline Device Lock / Theft Protection နှင့် Upgraded FRP (Setup Wizard & Bootloader Lock) ပါဝင်လာခြင်း | Official Server Auth / EDL Loader / ISP Pinout သို့မဟုတ် Authorized Service Method ဖြင့် မော်ဒယ်အလိုက် စစ်ဆေးဖြုတ်ပေးခြင်း | 1 - 24 Hours (Model အလိုက်) | Android 14/15/16 နောက်ဆုံးဗားရှင်း Lock တွေက Security အရမ်းမြင့်လို့ ဖုန်းမော်ဒယ်နဲ့ Patch ဗားရှင်းအလိုက် Server/Tool နဲ့ စစ်ဆေးပြီး အတိအကျ ဖြေရှင်းပေးပါမယ်ခင်ဗျ။ |
+| Software | Android 14 - 16+ (Latest OS) | SW-23 | Banking / Wallet App Blocked (Play Integrity / Root / Developer Mode Detected Error) | Bootloader Unlock ဖြစ်နေခြင်း၊ Custom ROM တင်ထားခြင်း သို့မဟုတ် Developer Options / Accessibility ဖွင့်ထားမိခြင်း | Developer Mode နှင့် Suspicious App များပိတ်ခြင်း၊ Official Stock ROM ပြန်တင်၍ Bootloader ပြန်ပိတ်ခြင်း (Relock) | 30 Mins - 1 Hour | KBZPay/WavePay နဲ့ Banking App တွေ ဖွင့်မရဘဲ Security Warning တက်နေရင် System Setting ပြန်ညှိပေးတာ ဒါမှမဟုတ် Official ROM ပြန်တင်ပြီး သုံးလို့ရအောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Android 14 - 16+ (Latest OS) | SW-24 | MDM / KG Lock / PayJoy / Finance Lock (အရစ်ကျ Lock / ကုမ္ပဏီ Lock ကျခြင်း) | အရစ်ကျဝယ်ယူထားသော ဖုန်း သို့မဟုတ် ကုမ္ပဏီစီမံခန့်ခွဲမှု (Knox Guard / MDM) ပါဝင်နေခြင်း | ဖုန်း၏ Lock အမျိုးအစား (KG Status / MDM Profile) ကို စစ်ဆေး၍ တရားဝင် ဖြုတ်နိုင်မည့်နည်းလမ်းနှင့် အကြံပြုချက်ပေးခြင်း | 30 Mins - 2 Hours | ဖုန်းမှာ KG Lock / Finance Lock ဒါမှမဟုတ် MDM စာတန်းတက်နေရင် ဖုန်းမော်ဒယ်နဲ့ Screen ပေါ်က စာတန်းလေး ဓာတ်ပုံရိုက်ပို့ပေးပါခင်ဗျ။ စစ်ဆေးပြီး ပြန်ဖြေပေးပါမယ်။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-25 | Restore Error 1110 / Storage Full Bootloop (Storage ပြည့်ပြီး Update မရ/ပန်းသီးလိုဂို ရပ်ခြင်း) | iPhone Storage 100% ပြည့်နေချိန် Restart ကျခြင်း သို့မဟုတ် iOS Update တင်မိခြင်း (Error 1110) | 3uTools / iTunes ဖြင့် Retain Data Update ကြိုးစားခြင်း (မရပါက Data Recovery စစ်ဆေးခြင်း သို့မဟုတ် Clean Restore ပြုလုပ်ခြင်း) | 1 - 2 Hours | Storage ပြည့်ပြီး Apple Logo မှာ ရပ်နေတာ (Error 1110) ဆိုရင် Data မပျက်အောင် အရင်ဆုံး ကြိုးစားပြင်ပေးပါမယ်ခင်ဗျ။ မရမှသာ Firmware အသစ်ပြန်တင်ရပါမယ်။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-26 | iTunes / 3uTools Restore Error 4013 / 4014 / 9 (Firmware တင်နေစဉ် Error တက်ပြီး ရပ်သွားခြင်း) | USB ကြိုး/Port မကောင်းခြင်း (Software) သို့မဟုတ် Face ID Ear Speaker Flex Short / NAND Storage IC ချို့ယွင်းခြင်း (Hardware) | Original Cable ဖြင့် DFU Mode မှ ပြန်တင်စစ်ဆေးခြင်း -> မရပါက Ear Speaker Flex ဖြုတ်စမ်းခြင်း နှင့် NAND IC စစ်ဆေးပြုပြင်ခြင်း | 1 - 3 Hours | Firmware တင်ရင်း Error 4013/4014/9 တက်နေတာက ကြိုးကြောင့် ဖြစ်နိုင်သလို Ear Speaker Flex နဲ့ NAND Storage ပိုင်းကြောင့်လည်း ဖြစ်တတ်ပါတယ်။ ဆိုင်မှာ အသေးစိတ် စစ်ဆေးပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-27 | MDM / Remote Management Lock (Reset ချပြီး ကုမ္ပဏီ/ကျောင်း Remote Management တောင်းခြင်း) | ပြည်ပကုမ္ပဏီ/အဖွဲ့အစည်းပိုင် iPhone/iPad ဖြစ်နေ၍ Reset ချတိုင်း MDM Profile ပြန်တောင်းခြင်း | MDM Bypass Tool ဖြင့် Remote Management Screen ကျော်ဖြတ်ပေးခြင်း (သို့) မူလအဖွဲ့အစည်းမှ ဖြုတ်ပေးရန် စစ်ဆေးခြင်း | 30 - 45 Mins | iPhone/iPad မှာ Remote Management (MDM) စာတန်းတက်နေရင် မိနစ် ၃၀ အတွင်း ပုံမှန်အတိုင်း ပြန်သုံးလို့ရအောင် ဖြေရှင်းပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-28 | SIM Not Supported / Carrier Lock (SIM ကတ်ထည့်မရ / နိုင်ငံခြားလိုင်း Lock ကျခြင်း) | ပြည်ပ Telecom Carrier (AT&T, T-Mobile, AU, SoftBank စသည်) နှင့် စာချုပ်ချုပ်ထားသော Lock ဖုန်းဖြစ်နေခြင်း | Carrier Check စစ်ဆေး၍ Official Factory Unlock ဝန်ဆောင်မှုလုပ်ခြင်း သို့မဟုတ် R-SIM / ICCID Chip ဖြင့် လိုင်းတက်အောင် ချိန်ညှိပေးခြင်း | 30 Mins (R-SIM) / 1 - 7 Days (Official) | SIM Not Supported ပြနေတာက နိုင်ငံခြား Carrier Lock ဖုန်းဖြစ်နေလို့ပါခင်ဗျ။ IMEI စစ်ပေးပြီး Official Unlock လုပ်မလား၊ R-SIM နဲ့ သုံးမလား အသက်သာဆုံး ရွေးချယ်နိုင်အောင် ကူညီပေးပါမယ်။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-29 | Unable to Activate / Baseband Firmware Missing (ဖုန်း Activate လုပ်မရခြင်း) | Modem Firmware ပျောက်နေခြင်း (Baseband IC ချို့ယွင်းမှု) သို့မဟုတ် Apple Activation Server ချိတ်ဆက်မှု Error ဖြစ်ခြင်း | Info တွင် IMEI နှင့် Modem Firmware ရှိ/မရှိ စစ်ဆေးခြင်း -> Software Restore စမ်းခြင်း -> Baseband ပျောက်ပါက Hardware ပြုပြင်ခြင်း | 1 - 3 Hours | iPhone Activate လုပ်မရဖြစ်နေရင် Software ကြောင့်လား၊ Baseband ပိုင်းကြောင့်လား အရင်စစ်ဆေးပြီး ပြန်သုံးလို့ရအောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-30 | Stuck in Recovery Mode / DFU Mode (ကြိုးပုံ/ကွန်ပျူတာပုံ ပေါ်ပြီး ပြန်မထွက်ခြင်း) | iOS Update ပြတ်တောက်သွားခြင်း သို့မဟုတ် Power/Volume ခလုတ်ညပ်နေခြင်း | 3uTools Exit Recovery Mode စမ်းသပ်ခြင်း -> မရပါက Data မပျက်အောင် Retain Data Firmware Flash ပြုလုပ်ခြင်း | 30 - 60 Mins | ဖုန်းမှာ ကွန်ပျူတာနဲ့ ကြိုးပုံပေါ်ပြီး ရပ်နေရင် Data မပျက်အောင် Recovery Mode ကနေ ပြန်ထွက်ပေးတာ ဒါမှမဟုတ် Firmware ပြန်တင်ပေးတာ လုပ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-31 | Screen Time Passcode Forgotten (Screen Time စကားဝှက်မေ့ခြင်း / Reset ချမရခြင်း) | Screen Time Passcode မေ့သွားခြင်းကြောင့် App Limit နှင့် Apple ID Sign Out လုပ်မရဖြစ်နေခြင်း | Apple ID မှတစ်ဆင့် Forgot Screen Time Passcode ပြန်ဖြည်ခြင်း (သို့) Data Backup ယူ၍ Software Tool ဖြင့် Screen Time ဖြုတ်ပေးခြင်း | 30 - 45 Mins | Screen Time စကားဝှက်မေ့လို့ Apple ID ထွက်မရ၊ App တွေ သုံးမရဖြစ်နေရင် Data မပျက်အောင် ပြန်ဖြုတ်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-32 | iOS Update Stuck / Heating / Battery Drain after Update (iOS အသစ်တင်ပြီး ဖုန်းပူ/လေး/အားကုန်မြန်ခြင်း) | OTA Update File မပြည့်စုံခြင်း သို့မဟုတ် Update ပြီးနောက် Background Indexing နှင့် Cache များ ပိတ်ဆို့နေခြင်း | ကွန်ပျူတာမှတစ်ဆင့် Clean Official IPSW Firmware ပြန်တင်ခြင်း နှင့် Settings Optimization ပြုလုပ်ပေးခြင်း | 45 Mins - 1 Hour | iOS အသစ်တင်ပြီးမှ ဖုန်းပူတာ၊ အားအကုန်မြန်တာနဲ့ စက်လေးနေတာတွေအတွက် ကွန်ပျူတာကနေ Official Firmware အပြည့်အစုံ ပြန်တင်ပေးရင် ပြန်ကောင်းသွားပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-33 | Apple ID Locked / Disabled / Stolen Device Protection Issue (Apple ID ပိတ်သွားခြင်း / Sign Out လုပ်မရခြင်း) | Password အကြိမ်ကြိမ်မှားခြင်း၊ Security Alert တက်ခြင်း သို့မဟုတ် Stolen Device Protection ဖွင့်ထားမိခြင်း | iforgot.apple.com မှတစ်ဆင့် Account Recovery တင်ပေးခြင်း နှင့် Stolen Device Protection Security Delay စနစ်တကျ ဖြေရှင်းပေးခြင်း | 30 Mins (Setup) / Apple Recovery Time | Apple ID ပိတ်သွားတာ ဒါမှမဟုတ် Sign Out လုပ်မရဖြစ်နေရင် Account Recovery ပြန်လျှောက်ပေးတာနဲ့ Stolen Device Protection ဖြေရှင်းနည်းတွေကို ဆိုင်မှာ ကူညီဆောင်ရွက်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-34 | iOS Downgrade / Beta Profile Removal (Beta ဗားရှင်းမှ ပုံမှန် iOS ပြန်ချခြင်း) | iOS Beta ဗားရှင်းစမ်းတင်မိပြီး Bug များခြင်း / App များ မကိုက်ညီခြင်း | Beta Updates ပိတ်၍ လက်ရှိ Apple Signed ဖြစ်နေသော Stable Official IPSW Firmware ပြန်လည်တင်ပေးခြင်း | 45 Mins - 1 Hour | iOS Beta ဗားရှင်းတင်မိပြီး Bug တွေများနေရင် ပုံမှန်တည်ငြိမ်တဲ့ Official iOS ဗားရှင်းကို ပြန်ပြောင်းတင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-35 | App Store / iCloud Sync Error / Cannot Connect to App Store (App Store ဒေါင်းမရခြင်း) | Apple ID Region/Billing ပြဿနာ၊ Date & Time လွဲနေခြင်း သို့မဟုတ် VPN/DNS Settings မှားနေခြင်း | Network Settings Reset ချခြင်း၊ DNS/Region ချိန်ညှိပေးခြင်း နှင့် Apple ID Billing စနစ်တကျ ပြင်ဆင်ပေးခြင်း | 15 - 30 Mins | App Store ဝင်မရတာ၊ App ဒေါင်းလုဒ်ဆွဲမရတာတွေကို မိနစ်ပိုင်းအတွင်း ပြန်သုံးလို့ရအောင် ချိန်ညှိပြင်ဆင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+| Software | Apple (iPhone / iPad - iOS) | SW-36 | iPadOS Disabled / Activation & Firmware Restore (iPad Lock ကျခြင်း / Logo ရပ်ခြင်း) | iPad Passcode မေ့ခြင်း သို့မဟုတ် iPadOS Update မအောင်မြင်ခြင်း | DFU Mode ဝင်၍ မော်ဒယ်နှင့်ကိုက်ညီသော Official iPadOS Firmware ပြန်လည်တင်ပေးခြင်း | 45 Mins - 1.5 Hours | iPad Passcode မေ့သွားတာ ဒါမှမဟုတ် Logo မှာ ရပ်နေတာတွေကို iPadOS Firmware အသစ်ပြန်တင်ပြီး ပြန်သုံးလို့ရအောင် ပြင်ပေးနိုင်ပါတယ်ခင်ဗျ။ |
+
+
+================================================================================
+Khit Thit - Common Faults & Chat Bot KB (2026)
+Sheet 2: Khit_Thit_LCD_Touch_Quote_2026
+================================================================================
+
+| ID | Brand | Model Series | Display Type | Est_Cost (MMK) | Customer_Quote (1.5x) | Warranty | ChatBot_Reply_Template |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| TL-01 | Apple | iPhone X | GX OLED | 50000 | 75000 | 1 Month | iPhone X မှန်လဲခ ခန့်မှန်း ၇၅,၀၀၀ ကျပ် (OLED) ဝန်းကျင်ပါ။ True Tone ပြန်ရေးပေးပါတယ်။ |
+| TL-02 | Apple | iPhone XR | Incell / LCD | 44000 | 66000 | 1 Month | iPhone XR မှန်လဲခ ခန့်မှန်း ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၁ နာရီအတွင်း အပြီးလဲပေးပါတယ်။ |
+| TL-03 | Apple | iPhone XS | GX OLED | 50000 | 75000 | 1 Month | iPhone XS မှန်လဲခ ခန့်မှန်း ၇၅,၀၀၀ ကျပ် (OLED) ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-04 | Apple | iPhone XS Max | Soft OLED | 70000 | 105000 | 1 Month | iPhone XS Max မှန်လဲခ ခန့်မှန်း ၁၀၅,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-05 | Apple | iPhone 11 | Incell / LCD | 50000 | 75000 | 1 Month | iPhone 11 မှန်လဲခ ခန့်မှန်း ၇၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၁ နာရီအတွင်း အပြီးရပါတယ်။ |
+| TL-06 | Apple | iPhone 11 Pro | Soft OLED | 90000 | 135000 | 1 Month | iPhone 11 Pro မှန်လဲခ ခန့်မှန်း ၁၃၅,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-07 | Apple | iPhone 11 Pro Max | Soft OLED | 100000 | 150000 | 1 Month | iPhone 11 Pro Max မှန်လဲခ ခန့်မှန်း ၁၅၀,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-08 | Apple | iPhone 12 | Soft OLED | 100000 | 150000 | 1 Month | iPhone 12 မှန်လဲခ ခန့်မှန်း ၁၅၀,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-09 | Apple | iPhone 12 Pro | Soft OLED | 100000 | 150000 | 1 Month | iPhone 12 Pro မှန်လဲခ ခန့်မှန်း ၁၅၀,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-10 | Apple | iPhone 12 Pro Max | Soft OLED | 140000 | 210000 | 1 Month | iPhone 12 Pro Max မှန်လဲခ ခန့်မှန်း ၂၁၀,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-11 | Apple | iPhone 13 | Soft OLED | 120000 | 180000 | 1 Month | iPhone 13 မှန်လဲခ ခန့်မှန်း ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Original မှန်လည်း မှာယူလဲပေးနိုင်ပါတယ်။ |
+| TL-12 | Apple | iPhone 13 Pro | 120Hz OLED | 240000 | 360000 | 1 Month | iPhone 13 Pro မှန်လဲခ ၃၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Green Screen ဆိုရင် Jumper ပြင်လို့ရမရ အရင်စစ်ပေးပါတယ်။ |
+| TL-13 | Apple | iPhone 13 Pro Max | 120Hz OLED | 260000 | 390000 | 1 Month | iPhone 13 Pro Max မှန်လဲခ ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Green/White Screen Jumper ပြင်ဆင်မှုလည်း ရပါတယ်။ |
+| TL-14 | Apple | iPhone 14 | Soft OLED | 140000 | 210000 | 1 Month | iPhone 14 မှန်လဲခ ခန့်မှန်း ၂၁၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-15 | Apple | iPhone 14 Plus | Soft OLED | 160000 | 240000 | 1 Month | iPhone 14 Plus မှန်လဲခ ခန့်မှန်း ၂၄၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-16 | Apple | iPhone 14 Pro | 120Hz OLED | 300000 | 450000 | 1 Month | iPhone 14 Pro မှန်လဲခ ခန့်မှန်း ၄၅၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-17 | Apple | iPhone 14 Pro Max | 120Hz OLED | 340000 | 510000 | 1 Month | iPhone 14 Pro Max မှန်လဲခ ခန့်မှန်း ၅၁၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-18 | Apple | iPhone 15 | Dynamic Island OLED | 260000 | 390000 | 1 Month | iPhone 15 မှန်လဲခ ခန့်မှန်း ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-19 | Apple | iPhone 15 Pro | 120Hz OLED | 340000 | 510000 | 1 Month | iPhone 15 Pro မှန်လဲခ ခန့်မှန်း ၅၁၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-20 | Apple | iPhone 15 Pro Max | 120Hz OLED | 400000 | 600000 | 1 Month | iPhone 15 Pro Max မှန်လဲခ ၆၀၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Grade အလိုက် ဆိုင်မှာ အသေးစိတ်စစ်ဆေးပေးပါတယ်။ |
+| TL-21 | Apple | iPhone 6 | Retina LCD | 24000 | 36000 | 1 Month | iPhone 6 မှန်လဲခ ခန့်မှန်း ၃၆,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးလဲပေးပါတယ်။ |
+| TL-22 | Apple | iPhone 6 Plus | Retina LCD | 28000 | 42000 | 1 Month | iPhone 6 Plus မှန်လဲခ ခန့်မှန်း ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-23 | Apple | iPhone 6s | Retina LCD | 26000 | 39000 | 1 Month | iPhone 6s မှန်လဲခ ခန့်မှန်း ၃၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-24 | Apple | iPhone 6s Plus | Retina LCD | 30000 | 45000 | 1 Month | iPhone 6s Plus မှန်လဲခ ခန့်မှန်း ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-25 | Apple | iPhone 7 | Retina LCD | 30000 | 45000 | 1 Month | iPhone 7 မှန်လဲခ ခန့်မှန်း ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ရေစိုခံတိပ်ပြန်ကပ်ပေးပါတယ်။ |
+| TL-26 | Apple | iPhone 7 Plus | Retina LCD | 34000 | 51000 | 1 Month | iPhone 7 Plus မှန်လဲခ ခန့်မှန်း ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-27 | Apple | iPhone 8 | Retina LCD | 34000 | 51000 | 1 Month | iPhone 8 မှန်လဲခ ခန့်မှန်း ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ True Tone ပြန်ရေးပေးပါတယ်။ |
+| TL-28 | Apple | iPhone 8 Plus | Retina LCD | 38000 | 57000 | 1 Month | iPhone 8 Plus မှန်လဲခ ခန့်မှန်း ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-29 | Apple | iPhone SE (2020) | Retina LCD | 36000 | 54000 | 1 Month | iPhone SE (2020) မှန်လဲခ ခန့်မှန်း ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-30 | Apple | iPhone SE (2022) | Retina LCD | 38000 | 57000 | 1 Month | iPhone SE (2022) မှန်လဲခ ခန့်မှန်း ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-31 | Apple | iPhone 12 Mini | Soft OLED | 90000 | 135000 | 1 Month | iPhone 12 Mini မှန်လဲခ ခန့်မှန်း ၁၃၅,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ပါ။ |
+| TL-32 | Apple | iPhone 13 Mini | Soft OLED | 110000 | 165000 | 1 Month | iPhone 13 Mini မှန်လဲခ ခန့်မှန်း ၁၆၅,၀၀၀ ကျပ် (Soft OLED) ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-33 | Apple | iPhone 15 Plus | Dynamic Island OLED | 280000 | 420000 | 1 Month | iPhone 15 Plus မှန်လဲခ ခန့်မှန်း ၄၂၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-34 | Apple | iPhone 16 | Dynamic Island OLED | 300000 | 450000 | 1 Month | iPhone 16 Plus မှန်လဲခ ခန့်မှန်း ၄၅၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-35 | Apple | iPhone 16 Plus | Dynamic Island OLED | 320000 | 480000 | 1 Month | iPhone 16 Plus မှန်လဲခ ခန့်မှန်း ၄၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-36 | Apple | iPhone 16 Pro | 120Hz OLED | 380000 | 570000 | 1 Month | iPhone 16 Pro မှန်လဲခ ခန့်မှန်း ၅၇၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-37 | Apple | iPhone 16 Pro Max | 120Hz OLED | 420000 | 630000 | 1 Month | iPhone 16 Pro Max မှန်လဲခ ခန့်မှန်း ၆၃၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Grade အလိုက် ဆိုင်မှာ စစ်ဆေးပေးပါတယ်။ |
+| TL-38 | Honor | Honor X7b | IPS LCD | 40000 | 60000 | 1 Month | Honor X7b မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-39 | Honor | Honor X9b | Curved AMOLED | 126000 | 189000 | 1 Month | Honor X9b မှန်ကွေးလဲခ ၁၈၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-40 | Honor | Honor X8b | AMOLED | 76000 | 114000 | 1 Month | Honor X8b (AMOLED) မှန်လဲခ ၁၁၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-41 | Honor | Honor X6a | IPS LCD | 34000 | 51000 | 1 Month | Honor X6a မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-42 | Honor | Honor X6b | IPS LCD | 36000 | 54000 | 1 Month | Honor X6b မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-43 | Honor | Honor X7a | IPS LCD | 36000 | 54000 | 1 Month | Honor X7a မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-44 | Honor | Honor X8a | IPS LCD | 40000 | 60000 | 1 Month | Honor X8a မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-45 | Honor | Honor X9a | Curved AMOLED | 110000 | 165000 | 1 Month | Honor X9a မှန်ကွေးလဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-46 | Honor | Honor X9c | Curved AMOLED | 130000 | 195000 | 1 Month | Honor X9c မှန်ကွေးလဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-47 | Honor | Honor 50 | Curved OLED | 100000 | 150000 | 1 Month | Honor 50 မှန်ကွေးလဲခ ၁၅၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-48 | Honor | Honor 70 | Curved OLED | 120000 | 180000 | 1 Month | Honor 70 မှန်ကွေးလဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-49 | Honor | Honor 90 Lite | IPS LCD | 44000 | 66000 | 1 Month | Honor 90 Lite မှန်လဲခ ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-50 | Honor | Honor 90 | Quad-Curved AMOLED | 130000 | 195000 | 1 Month | Honor 90 မှန်ကွေးလဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-51 | Honor | Honor 200 | Curved OLED | 140000 | 210000 | 1 Month | Honor 200 မှန်ကွေးလဲခ ၂၁၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-52 | Honor | Honor 200 Pro | Quad-Curved OLED | 180000 | 270000 | 1 Month | Honor 200 Pro မှန်ကွေးလဲခ ၂၇၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-53 | Honor | Honor Magic 4 Pro | LTPO OLED | 220000 | 330000 | 1 Month | Honor Magic 4 Pro မှန်လဲခ ၃၃၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-54 | Honor | Honor Magic 5 Pro | LTPO OLED | 260000 | 390000 | 1 Month | Honor Magic 5 Pro မှန်လဲခ ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-55 | Honor | Honor Magic 6 Pro | LTPO OLED | 320000 | 480000 | 1 Month | Honor Magic 6 Pro မှန်လဲခ ၄၈၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-56 | Huawei | Huawei Y6p | IPS LCD | 28000 | 42000 | 1 Month | Huawei Y6p မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-57 | Huawei | Huawei Nova 7i | IPS LCD | 38000 | 57000 | 1 Month | Huawei Nova 7i မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-58 | Huawei | Huawei Nova 9 | Curved OLED | 100000 | 150000 | 1 Month | Huawei Nova 9 မှန်ကွေးလဲခ ၁၅၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-59 | Huawei | Huawei Y7p | IPS LCD | 30000 | 45000 | 1 Month | Huawei Y7p မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးလဲပေးပါတယ်။ |
+| TL-60 | Huawei | Huawei Y9a | IPS LCD | 36000 | 54000 | 1 Month | Huawei Y9a မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-61 | Huawei | Huawei Nova 8i | IPS LCD | 40000 | 60000 | 1 Month | Huawei Nova 8i မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-62 | Huawei | Huawei Nova 10 | Curved OLED | 110000 | 165000 | 1 Month | Huawei Nova 10 မှန်ကွေးလဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-63 | Huawei | Huawei Nova 10 Pro | Curved OLED | 130000 | 195000 | 1 Month | Huawei Nova 10 Pro မှန်ကွေးလဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-64 | Huawei | Huawei Nova 11i | IPS LCD | 44000 | 66000 | 1 Month | Huawei Nova 11i မှန်လဲခ ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-65 | Huawei | Huawei Nova 11 | OLED | 100000 | 150000 | 1 Month | Huawei Nova 11 (OLED) မှန်လဲခ ၁၅၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-66 | Huawei | Huawei Nova 12i | IPS LCD | 44000 | 66000 | 1 Month | Huawei Nova 12i မှန်လဲခ ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-67 | Huawei | Huawei Nova 12s | OLED | 110000 | 165000 | 1 Month | Huawei Nova 12s (OLED) မှန်လဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-68 | Huawei | Huawei P40 | OLED | 120000 | 180000 | 1 Month | Huawei P40 (OLED) မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-69 | Huawei | Huawei P40 Pro | Quad-Curved OLED | 180000 | 270000 | 1 Month | Huawei P40 Pro မှန်ကွေးလဲခ ၂၇၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-70 | Huawei | Huawei P50 Pro | Curved OLED | 220000 | 330000 | 1 Month | Huawei P50 Pro မှန်ကွေးလဲခ ၃၃၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-71 | Huawei | Huawei P60 Pro | LTPO OLED | 260000 | 390000 | 1 Month | Huawei P60 Pro မှန်လဲခ ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-72 | Huawei | Huawei Mate 40 Pro | Curved OLED | 240000 | 360000 | 1 Month | Huawei Mate 40 Pro မှန်ကွေးလဲခ ၃၆၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-73 | Huawei | Huawei Mate 50 Pro | Curved OLED | 260000 | 390000 | 1 Month | Huawei Mate 50 Pro မှန်ကွေးလဲခ ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-74 | Infinix | Infinix Smart 8 | IPS LCD | 32000 | 48000 | 1 Month | Infinix Smart 8 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-75 | Infinix | Infinix Hot 40 Pro | IPS LCD | 38000 | 57000 | 1 Month | Infinix Hot 40 Pro မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-76 | Infinix | Infinix Smart 6 | IPS LCD | 28000 | 42000 | 1 Month | Infinix Smart 6 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-77 | Infinix | Infinix Smart 7 | IPS LCD | 28000 | 42000 | 1 Month | Infinix Smart 7 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-78 | Infinix | Infinix Hot 10 | IPS LCD | 30000 | 45000 | 1 Month | Infinix Hot 10 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-79 | Infinix | Infinix Hot 11 | IPS LCD | 32000 | 48000 | 1 Month | Infinix Hot 11 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-80 | Infinix | Infinix Hot 12 | IPS LCD | 34000 | 51000 | 1 Month | Infinix Hot 12 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-81 | Infinix | Infinix Hot 30 | IPS LCD | 36000 | 54000 | 1 Month | Infinix Hot 30 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-82 | Infinix | Infinix Note 12 | AMOLED | 56000 | 84000 | 1 Month | Infinix Note 12 (AMOLED) မှန်လဲခ ၈၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-83 | Infinix | Infinix Note 30 | IPS LCD | 42000 | 63000 | 1 Month | Infinix Note 30 မှန်လဲခ ၆၃,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-84 | Infinix | Infinix Note 40 Pro | Curved AMOLED | 90000 | 135000 | 1 Month | Infinix Note 40 Pro မှန်ကွေးလဲခ ၁၃၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-85 | Infinix | Infinix Zero 30 | Curved AMOLED | 96000 | 144000 | 1 Month | Infinix Zero 30 မှန်ကွေးလဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-86 | OnePlus | OnePlus Nord CE 3 Lite | IPS LCD | 48000 | 72000 | 1 Month | OnePlus Nord CE 3 Lite မှန်လဲခ ၇၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-87 | OnePlus | OnePlus 11 | Curved LTPO AMOLED | 220000 | 330000 | 1 Month | OnePlus 11 မှန်ကွေးလဲခ ၃၃၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-88 | OnePlus | OnePlus Nord N100 | IPS LCD | 40000 | 60000 | 1 Month | OnePlus Nord N100 မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-89 | OnePlus | OnePlus Nord N200 5G | IPS LCD | 44000 | 66000 | 1 Month | OnePlus Nord N200 5G မှန်လဲခ ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-90 | OnePlus | OnePlus Nord N10 5G | IPS LCD | 48000 | 72000 | 1 Month | OnePlus Nord N10 5G မှန်လဲခ ၇၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-91 | OnePlus | OnePlus Nord N30 5G | IPS LCD | 52000 | 78000 | 1 Month | OnePlus Nord N30 5G မှန်လဲခ ၇၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-92 | OnePlus | OnePlus Nord CE 2 Lite | IPS LCD | 48000 | 72000 | 1 Month | OnePlus Nord CE 2 Lite မှန်လဲခ ၇၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-93 | OnePlus | OnePlus Nord CE 4 Lite | AMOLED | 80000 | 120000 | 1 Month | OnePlus Nord CE 4 Lite (AMOLED) မှန်လဲခ ၁၂၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-94 | OnePlus | OnePlus Nord 2 | Fluid AMOLED | 90000 | 135000 | 1 Month | OnePlus Nord 2 (AMOLED) မှန်လဲခ ၁၃၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-95 | OnePlus | OnePlus Nord 3 | Fluid AMOLED | 110000 | 165000 | 1 Month | OnePlus Nord 3 (120Hz AMOLED) မှန်လဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-96 | OnePlus | OnePlus Nord 4 | Fluid AMOLED | 120000 | 180000 | 1 Month | OnePlus Nord 4 (AMOLED) မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-97 | OnePlus | OnePlus 8 | Fluid AMOLED | 120000 | 180000 | 1 Month | OnePlus 8 မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Green Line ဖြစ်ပါက Service Pack မှန်အစစ် လဲပေးပါတယ်။ |
+| TL-98 | OnePlus | OnePlus 8T | Fluid AMOLED | 120000 | 180000 | 1 Month | OnePlus 8T မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-99 | OnePlus | OnePlus 8 Pro | Curved Fluid AMOLED | 200000 | 300000 | 1 Month | OnePlus 8 Pro မှန်ကွေးလဲခ ၃၀၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-100 | OnePlus | OnePlus 9 | Fluid AMOLED | 130000 | 195000 | 1 Month | OnePlus 9 မှန်လဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-101 | OnePlus | OnePlus 9R | Fluid AMOLED | 130000 | 195000 | 1 Month | OnePlus 9R မှန်လဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-102 | OnePlus | OnePlus 9 Pro | Curved LTPO AMOLED | 220000 | 330000 | 1 Month | OnePlus 9 Pro မှန်ကွေးလဲခ ၃၃၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-103 | OnePlus | OnePlus 10 Pro | Curved LTPO2 AMOLED | 200000 | 300000 | 1 Month | OnePlus 10 Pro မှန်ကွေးလဲခ ၃၀၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-104 | OnePlus | OnePlus 10T | Fluid AMOLED | 160000 | 240000 | 1 Month | OnePlus 10T မှန်လဲခ ၂၄၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-105 | OnePlus | OnePlus 11R | Curved AMOLED | 180000 | 270000 | 1 Month | OnePlus 11R မှန်ကွေးလဲခ ၂၇၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-106 | OnePlus | OnePlus 12 | Curved LTPO AMOLED | 300000 | 450000 | 1 Month | OnePlus 12 မှန်ကွေးလဲခ ၄၅၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-107 | OnePlus | OnePlus 12R | Curved LTPO AMOLED | 240000 | 360000 | 1 Month | OnePlus 12R မှန်ကွေးလဲခ ၃၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-108 | OnePlus | OnePlus 13 | Micro-Quad Curved LTPO | 380000 | 570000 | 1 Month | OnePlus 13 မှန်လဲခ ၅၇၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-109 | OnePlus | OnePlus 13R | LTPO AMOLED | 260000 | 390000 | 1 Month | OnePlus 13R မှန်လဲခ ၃၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-110 | Oppo | Oppo A15 | IPS LCD | 28000 | 42000 | 1 Month | Oppo A15 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-111 | Oppo | Oppo A16 | IPS LCD | 30000 | 45000 | 1 Month | Oppo A16 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-112 | Oppo | Oppo A17 | IPS LCD | 32000 | 48000 | 1 Month | Oppo A17 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-113 | Oppo | Oppo A18 | IPS LCD | 32000 | 48000 | 1 Month | Oppo A18 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-114 | Oppo | Oppo A38 | IPS LCD | 34000 | 51000 | 1 Month | Oppo A38 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-115 | Oppo | Oppo A58 | IPS LCD | 38000 | 57000 | 1 Month | Oppo A58 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-116 | Oppo | Oppo A78 | AMOLED | 64000 | 96000 | 1 Month | Oppo A78 မှန်လဲခ ၉၆,၀၀၀ ကျပ် (AMOLED) ဝန်းကျင်ပါ။ |
+| TL-117 | Oppo | Oppo Reno 8 | AMOLED | 80000 | 120000 | 1 Month | Oppo Reno 8 မှန်လဲခ ၁၂၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ လက်ဗွေအလုပ်လုပ်ပါတယ်။ |
+| TL-118 | Oppo | Oppo Reno 11 | Curved AMOLED | 100000 | 150000 | 1 Month | Oppo Reno 11 မှန်ကွေးလဲခ ၁၅၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-119 | Oppo | Oppo A12 | IPS LCD | 26000 | 39000 | 1 Month | Oppo A12 မှန်လဲခ ၃၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-120 | Oppo | Oppo A31 (2020) | IPS LCD | 28000 | 42000 | 1 Month | Oppo A31 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-121 | Oppo | Oppo A53 | IPS LCD | 32000 | 48000 | 1 Month | Oppo A53 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-122 | Oppo | Oppo A54 | IPS LCD | 34000 | 51000 | 1 Month | Oppo A54 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-123 | Oppo | Oppo A55 | IPS LCD | 34000 | 51000 | 1 Month | Oppo A55 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-124 | Oppo | Oppo A57 (2022) | IPS LCD | 34000 | 51000 | 1 Month | Oppo A57 (2022) မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-125 | Oppo | Oppo A60 | IPS LCD | 38000 | 57000 | 1 Month | Oppo A60 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-126 | Oppo | Oppo A3x | IPS LCD | 36000 | 54000 | 1 Month | Oppo A3x မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-127 | Oppo | Oppo A74 | AMOLED | 64000 | 96000 | 1 Month | Oppo A74 (AMOLED) မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-128 | Oppo | Oppo A96 | IPS LCD | 40000 | 60000 | 1 Month | Oppo A96 မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-129 | Oppo | Oppo F17 | AMOLED | 64000 | 96000 | 1 Month | Oppo F17 (AMOLED) မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-130 | Oppo | Oppo F19 Pro | AMOLED | 68000 | 102000 | 1 Month | Oppo F19 Pro (AMOLED) မှန်လဲခ ၁၀၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-131 | Oppo | Oppo F21 Pro | AMOLED | 72000 | 108000 | 1 Month | Oppo F21 Pro မှန်လဲခ ၁၀၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-132 | Oppo | Oppo Reno 4 | AMOLED | 70000 | 105000 | 1 Month | Oppo Reno 4 မှန်လဲခ ၁၀၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-133 | Oppo | Oppo Reno 5 | AMOLED | 72000 | 108000 | 1 Month | Oppo Reno 5 မှန်လဲခ ၁၀၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-134 | Oppo | Oppo Reno 6 | AMOLED | 76000 | 114000 | 1 Month | Oppo Reno 6 မှန်လဲခ ၁၁၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-135 | Oppo | Oppo Reno 7 | AMOLED | 78000 | 117000 | 1 Month | Oppo Reno 7 မှန်လဲခ ၁၁၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-136 | Oppo | Oppo Reno 10 | Curved AMOLED | 96000 | 144000 | 1 Month | Oppo Reno 10 မှန်ကွေးလဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-137 | Oppo | Oppo Reno 12 | Curved AMOLED | 130000 | 195000 | 1 Month | Oppo Reno 12 မှန်ကွေးလဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-138 | Oppo | Oppo Find X5 Pro | Curved LTPO AMOLED | 220000 | 330000 | 1 Month | Oppo Find X5 Pro မှန်လဲခ ၃၃၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-139 | POCO | POCO X3 Pro | IPS LCD | 42000 | 63000 | 1 Month | POCO X3 Pro မှန်လဲခ ၆၃,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-140 | POCO | POCO X6 Pro | AMOLED | 86000 | 129000 | 1 Month | POCO X6 Pro မှန်လဲခ ၁၂၉,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-141 | POCO | POCO M3 | IPS LCD | 34000 | 51000 | 1 Month | POCO M3 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-142 | POCO | POCO M5 | IPS LCD | 36000 | 54000 | 1 Month | POCO M5 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-143 | POCO | POCO F3 | AMOLED | 86000 | 129000 | 1 Month | POCO F3 (AMOLED) မှန်လဲခ ၁၂၉,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-144 | POCO | POCO F5 | AMOLED | 96000 | 144000 | 1 Month | POCO F5 မှန်လဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-145 | POCO | POCO F6 | AMOLED | 110000 | 165000 | 1 Month | POCO F6 (1.5K AMOLED) မှန်လဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-146 | POCO | POCO F6 Pro | WQHD+ AMOLED | 140000 | 210000 | 1 Month | POCO F6 Pro မှန်လဲခ ၂၁၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-147 | Realme | Realme C33 | IPS LCD | 30000 | 45000 | 1 Month | Realme C33 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-148 | Realme | Realme C53 | IPS LCD | 36000 | 54000 | 1 Month | Realme C53 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-149 | Realme | Realme C55 | IPS LCD | 38000 | 57000 | 1 Month | Realme C55 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-150 | Realme | Realme C11 | IPS LCD | 28000 | 42000 | 1 Month | Realme C11 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-151 | Realme | Realme C21 | IPS LCD | 30000 | 45000 | 1 Month | Realme C21 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-152 | Realme | Realme C67 | IPS LCD | 38000 | 57000 | 1 Month | Realme C67 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-153 | Realme | Realme 8 | Super AMOLED | 74000 | 111000 | 1 Month | Realme 8 (AMOLED) မှန်လဲခ ၁၁၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-154 | Realme | Realme 11 Pro | Curved AMOLED | 110000 | 165000 | 1 Month | Realme 11 Pro မှန်ကွေးလဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-155 | Realme | Realme 10 | Super AMOLED | 70000 | 105000 | 1 Month | Realme 10 (AMOLED) မှန်လဲခ ၁၀၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-156 | Realme | Realme 12 Pro+ | Curved AMOLED | 120000 | 180000 | 1 Month | Realme 12 Pro+ မှန်ကွေးလဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-157 | Redmi | Redmi 9T | IPS LCD | 34000 | 51000 | 1 Month | Redmi 9T မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-158 | Redmi | Redmi 10C | IPS LCD | 30000 | 45000 | 1 Month | Redmi 10C မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-159 | Redmi | Redmi 12 | IPS LCD | 38000 | 57000 | 1 Month | Redmi 12 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-160 | Redmi | Redmi Note 9 | IPS LCD | 36000 | 54000 | 1 Month | Redmi Note 9 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-161 | Redmi | Redmi Note 14 | AMOLED | 78000 | 117000 | 1 Month | Redmi Note 14 (AMOLED) မှန်လဲခ ၁၁၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-162 | Redmi | Redmi Note 14 Pro | Curved AMOLED | 120000 | 180000 | 1 Month | Redmi Note 14 Pro မှန်ကွေးလဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-163 | Redmi | Redmi 14R 5G | IPS LCD | 44000 | 66000 | 1 Month | Redmi 14R 5G မှန်လဲခ ၆၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-164 | Redmi | Redmi Note 14 Pro+ | Curved 1.5K AMOLED | 130000 | 195000 | 1 Month | Redmi Note 14 Pro+ မှန်ကွေးလဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-165 | Samsung | Galaxy A03 | PLS LCD | 28000 | 42000 | 1 Month | Samsung Galaxy A03 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးရပါတယ်။ |
+| TL-166 | Samsung | Galaxy A04 | PLS LCD | 30000 | 45000 | 1 Month | Samsung Galaxy A04 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-167 | Samsung | Galaxy A05 | PLS LCD | 32000 | 48000 | 1 Month | Samsung Galaxy A05 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-168 | Samsung | Galaxy A05s | PLS LCD | 34000 | 51000 | 1 Month | Samsung Galaxy A05s မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-169 | Samsung | Galaxy A12 | PLS LCD | 30000 | 45000 | 1 Month | Samsung Galaxy A12 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးလဲပေးပါတယ်။ |
+| TL-170 | Samsung | Galaxy A13 | PLS LCD | 34000 | 51000 | 1 Month | Samsung Galaxy A13 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-171 | Samsung | Galaxy A14 | PLS LCD | 36000 | 54000 | 1 Month | Samsung Galaxy A14 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-172 | Samsung | Galaxy A15 | Super AMOLED | 64000 | 96000 | 1 Month | Samsung Galaxy A15 (AMOLED) မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-173 | Samsung | Galaxy A24 | Super AMOLED | 68000 | 102000 | 1 Month | Samsung Galaxy A24 (AMOLED) မှန်လဲခ ၁၀၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-174 | Samsung | Galaxy A25 | Super AMOLED | 72000 | 108000 | 1 Month | Samsung Galaxy A25 (120Hz AMOLED) မှန်လဲခ ၁၀၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-175 | Samsung | Galaxy A34 | Super AMOLED | 80000 | 120000 | 1 Month | Samsung Galaxy A34 မှန်လဲခ ၁၂၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ လက်ဗွေအလုပ်လုပ်ပါတယ်။ |
+| TL-176 | Samsung | Galaxy A52 | Super AMOLED | 86000 | 129000 | 1 Month | Samsung Galaxy A52 မှန်လဲခ ၁၂၉,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-177 | Samsung | Galaxy A54 | Super AMOLED | 106000 | 159000 | 1 Month | Samsung Galaxy A54 မှန်လဲခ ၁၅၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-178 | Samsung | Galaxy A55 | Super AMOLED | 120000 | 180000 | 1 Month | Samsung Galaxy A55 မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-179 | Samsung | Galaxy S23 Ultra | Dynamic AMOLED 2X | 360000 | 540000 | 1 Month | Samsung S23 Ultra မှန်အစစ် (Service Pack) ၅၄၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-180 | Samsung | Galaxy A02s | PLS LCD | 28000 | 42000 | 1 Month | Samsung Galaxy A02s မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-181 | Samsung | Galaxy A03s | PLS LCD | 28000 | 42000 | 1 Month | Samsung Galaxy A03s မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-182 | Samsung | Galaxy A04s | PLS LCD | 30000 | 45000 | 1 Month | Samsung Galaxy A04s မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-183 | Samsung | Galaxy A06 | PLS LCD | 34000 | 51000 | 1 Month | Samsung Galaxy A06 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-184 | Samsung | Galaxy A11 | PLS LCD | 28000 | 42000 | 1 Month | Samsung Galaxy A11 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-185 | Samsung | Galaxy A16 | Super AMOLED | 68000 | 102000 | 1 Month | Samsung Galaxy A16 (AMOLED) မှန်လဲခ ၁၀၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-186 | Samsung | Galaxy A21s | PLS LCD | 32000 | 48000 | 1 Month | Samsung Galaxy A21s မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-187 | Samsung | Galaxy A22 | Super AMOLED | 60000 | 90000 | 1 Month | Samsung Galaxy A22 (AMOLED) မှန်လဲခ ၉၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-188 | Samsung | Galaxy A23 | PLS LCD | 36000 | 54000 | 1 Month | Samsung Galaxy A23 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-189 | Samsung | Galaxy A31 | Super AMOLED | 64000 | 96000 | 1 Month | Samsung Galaxy A31 (AMOLED) မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-190 | Samsung | Galaxy A32 | Super AMOLED | 70000 | 105000 | 1 Month | Samsung Galaxy A32 မှန်လဲခ ၁၀၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ လက်ဗွေအလုပ်လုပ်ပါတယ်။ |
+| TL-191 | Samsung | Galaxy A33 5G | Super AMOLED | 76000 | 114000 | 1 Month | Samsung Galaxy A33 5G မှန်လဲခ ၁၁၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-192 | Samsung | Galaxy A35 5G | Super AMOLED | 96000 | 144000 | 1 Month | Samsung Galaxy A35 5G မှန်လဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-193 | Samsung | Galaxy A51 | Super AMOLED | 68000 | 102000 | 1 Month | Samsung Galaxy A51 မှန်လဲခ ၁၀၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-194 | Samsung | Galaxy A53 5G | Super AMOLED | 90000 | 135000 | 1 Month | Samsung Galaxy A53 5G မှန်လဲခ ၁၃၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-195 | Samsung | Galaxy A71 | Super AMOLED Plus | 90000 | 135000 | 1 Month | Samsung Galaxy A71 မှန်လဲခ ၁၃၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-196 | Samsung | Galaxy A72 | Super AMOLED | 96000 | 144000 | 1 Month | Samsung Galaxy A72 မှန်လဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-197 | Samsung | Galaxy A73 5G | Super AMOLED Plus | 110000 | 165000 | 1 Month | Samsung Galaxy A73 5G မှန်လဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-198 | Samsung | Galaxy M12 | PLS LCD | 32000 | 48000 | 1 Month | Samsung Galaxy M12 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-199 | Samsung | Galaxy M32 | Super AMOLED | 64000 | 96000 | 1 Month | Samsung Galaxy M32 မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-200 | Samsung | Galaxy M52 5G | Super AMOLED Plus | 90000 | 135000 | 1 Month | Samsung Galaxy M52 5G မှန်လဲခ ၁၃၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-201 | Samsung | Galaxy S20 FE | Super AMOLED | 120000 | 180000 | 1 Month | Samsung S20 FE မှန်လဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-202 | Samsung | Galaxy S21 Ultra | Dynamic AMOLED 2X | 300000 | 450000 | 1 Month | Samsung S21 Ultra မှန်အစစ် ၄၅၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-203 | Samsung | Galaxy S22 Ultra | Dynamic AMOLED 2X | 340000 | 510000 | 1 Month | Samsung S22 Ultra မှန်အစစ် ၅၁၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-204 | Samsung | Galaxy S24 Ultra | Dynamic AMOLED 2X | 400000 | 600000 | 1 Month | Samsung S24 Ultra မှန်အစစ် (Service Pack) ၆၀၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-205 | Tecno | Tecno Spark 20 | IPS LCD | 34000 | 51000 | 1 Month | Tecno Spark 20 မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-206 | Tecno | Tecno Pova 6 Pro | AMOLED | 64000 | 96000 | 1 Month | Tecno Pova 6 Pro မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-207 | Tecno | Tecno Spark Go 2024 | IPS LCD | 28000 | 42000 | 1 Month | Tecno Spark Go 2024 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-208 | Tecno | Tecno Spark 7 | IPS LCD | 28000 | 42000 | 1 Month | Tecno Spark 7 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-209 | Tecno | Tecno Spark 8C | IPS LCD | 30000 | 45000 | 1 Month | Tecno Spark 8C မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-210 | Tecno | Tecno Spark 10 | IPS LCD | 32000 | 48000 | 1 Month | Tecno Spark 10 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-211 | Tecno | Tecno Spark 20 Pro | IPS LCD | 38000 | 57000 | 1 Month | Tecno Spark 20 Pro မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-212 | Tecno | Tecno Pova 4 | IPS LCD | 38000 | 57000 | 1 Month | Tecno Pova 4 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-213 | Tecno | Tecno Pova 5 | IPS LCD | 40000 | 60000 | 1 Month | Tecno Pova 5 မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-214 | Tecno | Tecno Camon 19 | IPS LCD | 40000 | 60000 | 1 Month | Tecno Camon 19 မှန်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-215 | Tecno | Tecno Camon 20 | AMOLED | 60000 | 90000 | 1 Month | Tecno Camon 20 (AMOLED) မှန်လဲခ ၉၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-216 | Tecno | Tecno Camon 30 | AMOLED | 76000 | 114000 | 1 Month | Tecno Camon 30 (AMOLED) မှန်လဲခ ၁၁၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-217 | Vivo | Vivo Y12 | IPS LCD | 28000 | 42000 | 1 Month | Vivo Y12 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-218 | Vivo | Vivo Y15 | IPS LCD | 28000 | 42000 | 1 Month | Vivo Y15 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-219 | Vivo | Vivo Y20 | IPS LCD | 30000 | 45000 | 1 Month | Vivo Y20 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-220 | Vivo | Vivo Y21 | IPS LCD | 32000 | 48000 | 1 Month | Vivo Y21 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-221 | Vivo | Vivo Y17s | IPS LCD | 34000 | 51000 | 1 Month | Vivo Y17s မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-222 | Vivo | Vivo Y36 | IPS LCD | 38000 | 57000 | 1 Month | Vivo Y36 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-223 | Vivo | Vivo V29 | Curved AMOLED | 120000 | 180000 | 1 Month | Vivo V29 မှန်ကွေးလဲခ ၁၈၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-224 | Vivo | Vivo V30 | Curved AMOLED | 126000 | 189000 | 1 Month | Vivo V30 မှန်ကွေးလဲခ ၁၈၉,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-225 | Vivo | Vivo Y02 | IPS LCD | 28000 | 42000 | 1 Month | Vivo Y02 မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-226 | Vivo | Vivo Y03 | IPS LCD | 30000 | 45000 | 1 Month | Vivo Y03 မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-227 | Vivo | Vivo Y12s | IPS LCD | 28000 | 42000 | 1 Month | Vivo Y12s မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-228 | Vivo | Vivo Y15s | IPS LCD | 28000 | 42000 | 1 Month | Vivo Y15s မှန်လဲခ ၄၂,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-229 | Vivo | Vivo Y16 | IPS LCD | 32000 | 48000 | 1 Month | Vivo Y16 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-230 | Vivo | Vivo Y18 | IPS LCD | 32000 | 48000 | 1 Month | Vivo Y18 မှန်လဲခ ၄၈,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-231 | Vivo | Vivo Y22s | IPS LCD | 36000 | 54000 | 1 Month | Vivo Y22s မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-232 | Vivo | Vivo Y27 | IPS LCD | 36000 | 54000 | 1 Month | Vivo Y27 မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-233 | Vivo | Vivo Y28 | IPS LCD | 38000 | 57000 | 1 Month | Vivo Y28 မှန်လဲခ ၅၇,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-234 | Vivo | Vivo Y33s | IPS LCD | 36000 | 54000 | 1 Month | Vivo Y33s မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-235 | Vivo | Vivo Y100 | AMOLED | 68000 | 102000 | 1 Month | Vivo Y100 (AMOLED) မှန်လဲခ ၁၀၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-236 | Vivo | Vivo V20 | AMOLED | 64000 | 96000 | 1 Month | Vivo V20 (AMOLED) မှန်လဲခ ၉၆,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-237 | Vivo | Vivo V21 | AMOLED | 66000 | 99000 | 1 Month | Vivo V21 မှန်လဲခ ၉၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-238 | Vivo | Vivo V23 5G | AMOLED | 76000 | 114000 | 1 Month | Vivo V23 5G မှန်လဲခ ၁၁၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-239 | Vivo | Vivo V25 | AMOLED | 80000 | 120000 | 1 Month | Vivo V25 မှန်လဲခ ၁၂၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-240 | Vivo | Vivo V27 | Curved AMOLED | 116000 | 174000 | 1 Month | Vivo V27 မှန်ကွေးလဲခ ၁၇၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-241 | Vivo | Vivo V40 | Curved AMOLED | 140000 | 210000 | 1 Month | Vivo V40 မှန်ကွေးလဲခ ၂၁၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-242 | Vivo | Vivo X80 | Curved AMOLED | 160000 | 240000 | 1 Month | Vivo X80 မှန်လဲခ ၂၄၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-243 | Xiaomi | Redmi 9A | IPS LCD | 26000 | 39000 | 1 Month | Redmi 9A မှန်လဲခ ၃၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးရပါတယ်။ |
+| TL-244 | Xiaomi | Redmi 9C | IPS LCD | 26000 | 39000 | 1 Month | Redmi 9C မှန်လဲခ ၃၉,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-245 | Xiaomi | Redmi 10A | IPS LCD | 26000 | 39000 | 1 Month | Redmi 10A မှန်လဲခ ၃၉,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-246 | Xiaomi | Redmi 12C | IPS LCD | 30000 | 45000 | 1 Month | Redmi 12C မှန်လဲခ ၄၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-247 | Xiaomi | Redmi 13C | IPS LCD | 34000 | 51000 | 1 Month | Redmi 13C မှန်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-248 | Xiaomi | Redmi 14C | IPS LCD | 36000 | 54000 | 1 Month | Redmi 14C မှန်လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-249 | Xiaomi | Redmi Note 10 | AMOLED | 54000 | 81000 | 1 Month | Redmi Note 10 မှန်လဲခ ၈၁,၀၀၀ ကျပ် (AMOLED) ဝန်းကျင်ပါ။ |
+| TL-250 | Xiaomi | Redmi Note 11 | AMOLED | 56000 | 84000 | 1 Month | Redmi Note 11 မှန်လဲခ ၈၄,၀၀၀ ကျပ် (AMOLED) ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-251 | Xiaomi | Redmi Note 12 | AMOLED | 64000 | 96000 | 1 Month | Redmi Note 12 မှန်လဲခ ၉၆,၀၀၀ ကျပ် (120Hz AMOLED) ဝန်းကျင်ပါ။ |
+| TL-252 | Xiaomi | Redmi Note 13 | AMOLED | 72000 | 108000 | 1 Month | Redmi Note 13 မှန်လဲခ ၁၀၈,၀၀၀ ကျပ် (AMOLED) ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-253 | Xiaomi | Redmi Note 13 Pro | 1.5K AMOLED | 82000 | 123000 | 1 Month | Redmi Note 13 Pro မှန်လဲခ ၁၂၃,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-254 | Xiaomi | Xiaomi Mi 10T | IPS LCD | 48000 | 72000 | 1 Month | Xiaomi Mi 10T မှန်လဲခ ၇၂,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-255 | Xiaomi | Xiaomi 11T | AMOLED | 80000 | 120000 | 1 Month | Xiaomi 11T မှန်လဲခ ၁၂၀,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-256 | Xiaomi | Xiaomi 12T | AMOLED | 96000 | 144000 | 1 Month | Xiaomi 12T မှန်လဲခ ၁၄၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-257 | Xiaomi | Xiaomi 13T | AMOLED | 110000 | 165000 | 1 Month | Xiaomi 13T မှန်လဲခ ၁၆၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-258 | Xiaomi | Xiaomi 14 | LTPO OLED | 180000 | 270000 | 1 Month | Xiaomi 14 မှန်လဲခ ၂၇၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| TL-259 | Xiaomi | Xiaomi 14T | AMOLED | 130000 | 195000 | 1 Month | Xiaomi 14T (144Hz AMOLED) မှန်လဲခ ၁၉၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| TL-260 | Xiaomi | Xiaomi 14 Ultra | Quad-Curved LTPO | 360000 | 540000 | 1 Month | Xiaomi 14 Ultra မှန်လဲခ ၅၄၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+
+
+================================================================================
+Khit Thit - Common Faults & Chat Bot KB (2026)
+Sheet 3: Khit_Thit_Parts_Repair_2026
+================================================================================
+
+| Part_ID | Category | Compatible Scope | Common Symptom | Est_Cost (MMK) | Customer_Quote (1.5x) | Est_Time | ChatBot_Reply_Template |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| PRT-001 | Battery | Android Standard (Redmi/OPPO/Vivo/Samsung A) | ဘက်ထရီဖောင်း၊ အားအကုန်မြန်၊ ပါဝါပိတ် | 20000 | 30000 | 30 Min | Android ဘက်ထရီအသစ်လဲခ ၃၀,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ မိနစ် ၃၀ အတွင်း အပြီးလဲပေးပါတယ်။ |
+| PRT-002 | Battery | Android Fast-Charge / Dual Cell (Flagship) | 67W/120W အားသွင်းမရ၊ ဘက်ထရီပူ | 34000 | 51000 | 45 Min | Fast-Charge ဘက်ထရီအသစ်လဲခ ၅၁,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| PRT-003 | Battery | iPhone X – 15 Series (No Message / BMS) | Battery Health 80% အောက်၊ Service ပြ | 40000 | 60000 | 1 Hour | iPhone ဘက်ထရီအသစ်လဲခ ၆၀,၀၀၀ ကျပ်မှစပြီး မော်ဒယ်အလိုက်ရှိပါတယ်။ Battery Health 100% ပြန်ပြအောင် လုပ်ပေးနိုင်ပါတယ်။ |
+| PRT-004 | Charging Port | Android Micro-USB / Type-C (Sub-board) | အားမဝင်၊ အားသွင်းခေါင်းချောင်၊ Fast Charge ပျောက် | 16000 | 24000 | 45 Min | အားသွင်းခေါင်း (Charging Board) အသစ်လဲခ ၂၄,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ၄၅ မိနစ်အတွင်း အပြီးရပါတယ်။ |
+| PRT-005 | Charging Port | iPhone Lightning / Type-C Charging Flex | အားမဝင်၊ PC ချိတ်မရ၊ 3-Min Restart | 36000 | 54000 | 1 Hour | iPhone အားသွင်းကြိုးပြား (Charging Flex) လဲခ ၅၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| PRT-006 | Audio | Loudspeaker / Earpiece / Mic | အသံမထွက်၊ ဖုန်းပြောအသံတိုး၊ တစ်ဖက်ကမကြားရ | 14000 | 21000 | 45 Min | စပီကာ/မိုက် အသစ်လဲခ ၂၁,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ ဖုန်ပိတ်ရုံဆိုရင် သန့်ရှင်းရေးလုပ်ပေးရုံနဲ့ သက်သာပါတယ်။ |
+| PRT-007 | Housing | Back Cover / Back Glass (Android) | နောက်ဖုံးကွဲ၊ ကျောကာဗာပွန်းပဲ့ | 16000 | 24000 | 30 Min | Android နောက်ဖုံးအသစ်လဲခ ၂၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| PRT-008 | Housing | iPhone Back Glass (Laser Removal) | iPhone ကျောမှန်ကွဲ | 40000 | 60000 | 2 Hours | iPhone ကျောမှန်အသစ်လဲခ ၆၀,၀၀၀ ကျပ်မှစပြီး မော်ဒယ်အလိုက်ရှိပါတယ်။ |
+| PRT-009 | Camera | Camera Lens Glass (အပြင်မှန်) | ကင်မရာမှန်ကွဲ၊ ပုံဝါး | 10000 | 15000 | 30 Min | ကင်မရာအပြင်မှန်လဲခ ၁၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ |
+| PRT-010 | Camera | Main / Front Camera Module | ကင်မရာမည်း၊ Focus မပြတ်၊ တုန်ခါ | 40000 | 60000 | 1 Hour | ကင်မရာအလုံးလိုက်လဲခ ၆၀,၀၀၀ ကျပ်ဝန်းကျင်မှစ၍ မော်ဒယ်အလိုက်ရှိပါတယ်။ |
+| PRT-011 | Flex Cable | Power / Volume Button Flex / Fingerprint | ပါဝါခလုတ်နှိပ်မရ၊ အသံခလုတ်ကပ်၊ လက်ဗွေမမိ | 16000 | 24000 | 45 Min | ပါဝါ/အသံခလုတ် ကြိုးပြားလဲခ ၂၄,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
+| PRT-012 | Cleaning | Water Damage Ultrasonic Cleaning | ရေဝင်၊ ရေကျ၊ Board ဆားပေါက် | 20000 | 30000 | 2–3 Hours | ရေဝင်ဖုန်း Board သန့်ရှင်းရေးနှင့် စစ်ဆေးခ ၃၀,၀၀၀ ကျပ်ပါ။ အစိတ်အပိုင်းပျက်စီးမှုရှိပါက ထပ်မံအကြောင်းကြားပေးပါတယ်။ |
+| PRT-013 | Motherboard | Charging IC / Power IC / Backlight IC | ပါဝါမတက် (Dead)၊ အားမဝင် (Board Error)၊ မီးမလင်း | 40000 | 60000 | 1–2 Days | Motherboard IC ပြင်ဆင်ခ ၆၀,၀၀၀ ကျပ်မှစ၍ ဖြစ်ပွားမှုအပေါ်မူတည်ပြီး ကျသင့်ပါမယ်။ |
+| PRT-014 | Motherboard | CPU Reballing (POCO X3 / Redmi Note 10 Pro) | Dead Boot, Camera/Audio ပျောက်၊ Restart ကျ | 50000 | 75000 | 1–2 Days | CPU Reballing ပြင်ဆင်ခ ၇၅,၀၀၀ ကျပ်ဝန်းကျင်ပါ။ Data မပျက်အောင် ဦးစားပေးပြင်ဆင်ပေးပါတယ်။ |
+| PRT-015 | Motherboard | Baseband / Network IC / Wi-Fi IC | လိုင်းမမိ (No Service)၊ Wi-Fi မှိန်နေခြင်း | 50000 | 75000 | 1–2 Days | Network/Wi-Fi IC ပြင်ဆင်ခ ၇၅,၀၀၀ ကျပ်ဝန်းကျင်ကျသင့်ပါမယ်။ |
