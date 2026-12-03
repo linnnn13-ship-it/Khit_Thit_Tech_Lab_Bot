@@ -1,0 +1,85 @@
+================================================================================
+                    FRP PROJECT (PROFIX STUDIO BENCH) — စနစ်သုံးသပ်ချက် အနှစ်ချုပ်
+================================================================================
+
+၁။ စီမံကိန်း၏ အဓိက ရည်ရွယ်ချက် (Project Objective & Mission)
+--------------------------------------------------------------------------------
+FRP Project (Profix Studio) သည် မိုဘိုင်းဖုန်းပြုပြင်ရေးစင်တာများ (Phone Lab & IC Repair Centers)
+နှင့် Technician များအတွက် သီးသန့်တည်ဆောက်ထားသော Offline Captive Wi-Fi Portal & Hardware
+Diagnostic Bench စနစ်ဖြစ်ပါသည်။
+
+Factory Reset Protection (FRP) ကြောင့် Setup Wizard တွင် ပိတ်မိနေသော Android ဖုန်းများ
+(Android 8.0 Oreo မှသည် နောက်ဆုံးပေါ် Android 15/16+ အထိ) ကို ပြင်ပ အင်တာနက် အသုံးမပြုဘဲ
+Local Hotspot မှတစ်ဆင့် ဖုန်း၏ Brand နှင့် Android ဗားရှင်းကို အလိုအလျောက် ခွဲခြားသိရှိစေပြီး၊
+တရားဝင် System Intent များ၊ OEM Store Deep-Links များနှင့် Hardware Diagnostics/ADB Ports များ
+ဖွင့်လှစ်ကာ စနစ်တကျ ပြန်လည်အသက်သွင်းနိုင်စေရန် ရည်ရွယ်ပါသည်။
+
+
+၂။ စနစ်၏ အခြေခံ ဗိသုကာနှင့် အစိတ်အပိုင်းများ (System Architecture)
+--------------------------------------------------------------------------------
+စနစ်ကို အဓိက အစိတ်အပိုင်းကြီး (၃) ရပ်ဖြင့် ဖွဲ့စည်းထားပါသည်-
+
+[က] Host PC Network & Hardware Controller (Backend)
+  1. portal_2.py (HTTP / Captive Portal Server):
+     - Flask အခြေခံ Local HTTP Server ဖြစ်ပြီး Host PC ၏ Hotspot IP (192.168.137.1:80) တွင် မောင်းနှင်သည်။
+     - Captive Portal Detection Requests (/generate_204, /gen_204, /hotspot-detect.html) များကို ဖမ်းယူကာ index.html သို့ အလိုအလျောက် Redirect ပြုလုပ်ပေးသည်။
+     - Local REST APIs:
+       • /api/portal-info : ဆာဗာ IP၊ ချိတ်ဆက်ထားသော Client IP နှင့် ဒေသတွင်း Tool APKs စာရင်း ထုတ်ပေးခြင်း။
+       • /api/usb-diag   : Windows PowerShell မှတစ်ဆင့် ချိတ်ဆက်ထားသော USB Interfaces (ADB, Qualcomm Diag 9091, MTK VCOM, Unisoc Diag, Samsung Modem) များကို Real-time စစ်ဆေးပေးခြင်း။
+       • /api/usb-exec   : PC ဘက်မှ အတည်ပြုပြီးသား ADB / Fastboot commands များကို အဝေးမှ လှမ်းခိုင်းနိုင်ခြင်း။
+       • /escape-204     : HTTP 204 No Content ပြန်ပေးခြင်းဖြင့် ဖုန်း၏ Captive Browser ဘောင်ကို ဖောက်ထွက်စေခြင်း။
+  2. dhcp_repeater_2.py (Raw Packet & Network Repeater):
+     - Hotspot ပေါ်သို့ ချိတ်ဆက်လာသော Client MAC Address များနှင့် IP များကို ကြားဖြတ်ဖမ်းယူပေးပြီး Captive Sign-in Notification အမြန်ဆုံး တက်လာအောင် ထိန်းကျောင်းပေးသည်။
+  3. start_portal.bat:
+     - Administrator အခွင့်အရေးဖြင့် Virtual Adapter များကို စစ်ဆေးကာ Backend ဝန်ဆောင်မှုများကို တစ်ပြိုင်နက် စတင်ပေးသော Launcher Script။
+
+[ခ] Client-Side Single-File Application (web/index.html)
+  - Zero-Dependency / Standalone HTML5 + CSS + JavaScript ဖိုင်အဖြစ် တည်ဆောက်ထားသည်။
+  - Modular Engine Architecture:
+    JSON Blocks (<script type="application/json" class="engine-module">) ဖြင့် ဒေတာများကို သီးခြားခွဲထုတ်ထားပြီး UI Renderers များဖြင့် Dynamic ဆွဲတင်ပေးသည်။
+  - 21-Brand OEM & Tier Classifier:
+    Client User-Agent၊ WebGL Vendor/Renderer (GPU Sniffing - Adreno, Mali, PowerVR) နှင့် Screen Dimensions များကို ပေါင်းစပ်၍ ဖုန်း၏ တကယ့် OEM Brand နှင့် Android ဗားရှင်း (Tier) ကို တိကျစွာ ခွဲခြားသည်။
+
+[ဂ] Hardened Dispatcher & Multi-Hop Fallback Queue (Execution Layer)
+  - Android 12–16+ Strict Sandbox များတွင် Captive WebView Infinite Reload Loop မဖြစ်ပေါ်စေရန် Explicit Intent Safe Guard တပ်ဆင်ထားခြင်း။
+  - Multi-Hop Fallback Queue (;;): ခလုတ်တစ်ခု နှိပ်လိုက်ပါက မူလလမ်းကြောင်း မရပါက Fallback 1 -> Fallback 2 ဟူ၍ အရန်လမ်းကြောင်းများသို့ အလိုအလျောက် ကူးပြောင်းပေးခြင်း။
+  - Verified Auto-Step Hook: Target App Foreground သို့ အမှန်တကယ် ပွင့်သွားမှသာ Step Done အဖြစ် အတည်ပြု မှတ်သားပေးခြင်း။
+
+
+၃။ အဓိက မော်ဂျူးများ (Core Modular Engines)
+--------------------------------------------------------------------------------
+1. Engine 02 (Android Versions Matrix):
+   - Android 8.0 မှ 16+ အထိ လုံခြုံရေးအဆင့်အလိုက် Direct Settings Launcher၊ Android 15 Direct Package Scheme (intent://com.android.settings/#Intent;scheme=android-app;end) နှင့် Private Space Bridges များ ပါဝင်သည်။
+2. Engine 03 (21 OEM Brand Deep-Links):
+   - Samsung (Galaxy Store), Xiaomi (GetApps), Vivo (V-Appstore), Oppo (HeyTap), Infinix (PalmStore), Huawei (AppMarket) အပါအဝင် Brand ၂၁ မျိုးအတွက် တရားဝင် Store Deep-Link လမ်းကြောင်းများ။
+3. Engine 04 (Captive WebView Escape):
+   - Captive Browser Sandbox ကို ဖောက်ထွက်ရန် /escape-204 Route၊ Web Search Intent နှင့် Native System Share Sheet (ACTION_SEND) Bridges များ။
+4. Engine 05 (53 Intent Presets):
+   - Setup Wizard ကျော်လွှားရန်နှင့် Shortcut Maker / Settings Activity များ တိုက်ရိုက်ပွင့်စေရန် စမ်းသပ်ပြီးသား 53 Presets Injector နှင့် Custom Intent Builder။
+5. Engine 06 (Hosted APK Transport):
+   - Host PC ရှိ /web/apks/ ထဲမှ Tool APK များကို ကြိုးမလိုဘဲ ဖုန်းထဲသို့ ဒေါင်းလုဒ် ရယူနိုင်သော အော့ဖ်လိုင်း ဆာဗာ။
+6. Engine 11 (21-Brand Diag Port & Dialer Matrix):
+   - Samsung (*#0*#, *#0808#), Vivo (*#558#), Oppo (*#8011#), MTK (*#*#3646633#*#*), Unisoc (*#*#83781#*#*), Huawei (*#*#2846579#*#*) စသည့် Hardware / Modem / Diag Port ဖွင့် ကုဒ်များ။
+7. Engine 12 (Guided Playbooks):
+   - Android 14–16+ စနစ်သစ်များအတွက် Brand ၂၁ မျိုးလုံးကို လွှမ်းခြုံထားသော Step-by-Step အဆင့်ဆင့် ကျော်လွှားနည်း Playbooks ၁၃ ခု (Auto-Step Verification နှင့် Fallback Chains ပါဝင်သည်)။
+
+
+၄။ ဆင့်ကဲပြောင်းလဲမှု မှတ်တမ်းအကျဉ်း (Version Evolution History)
+--------------------------------------------------------------------------------
+- T10 (v11.0 / v21.0 မူလလက်ဟောင်း): အခြေခံ HTML UI ဖြင့် စတင်ခဲ့ပြီး Syntax bugs များနှင့် မပြည့်စုံသေးသော Handlers များ ရှိခဲ့သည်။
+- LMV_1 မှ LMV_4: 21-Brand Router နှင့် WebGL Sniffing ကို စတင်ထည့်သွင်းခဲ့သည်။
+- LMV_5_V2: Multi-engine စနစ် ဖြစ်လာသော်လည်း Implicit Intent Loop Trap နှင့် Single-Hop ကန့်သတ်ချက်များ ရှိခဲ့သည်။
+- LMV_5_V3 (Fixed by GEM): Loop Trap ကို အောင်မြင်စွာ ဖြေရှင်းခဲ့ပြီး Multi-Hop (;;) Fallback နှင့် Brand Group Filter များ ထည့်သွင်းကာ အလွန်တည်ငြိမ်သော အဆင့်သို့ ရောက်ရှိခဲ့သည်။
+- LMV_5_V4: Playbook ၁၃ ခုအပြည့်၊ Scoped Reset၊ Auto-Step Verification နှင့် Dialer Emergency Fallback များ ပေါင်းစပ်ခဲ့သည်။
+- LMV_6_V2: V3 Fixed by GEM ၏ Kernel စွမ်းဆောင်ရည်နှင့် V4 ၏ Playbook ၁၃ ခုကို ပေါင်းစပ်ထားသော Full Edition။
+- LMV_6_Slim (အကြံပြု ဗားရှင်း): ဆိုင်တွင်း Single Bench တွင် မလိုအပ်သော Clipboard Polling နှင့် Background Fleet ဝန်များကို ဖယ်ရှားကာ အလွန်ပေါ့ပါးမြန်ဆန်သော FRP Core 7 Engines သီးသန့် အချောသတ်ဗားရှင်း။
+
+
+၅။ စံပြုလုပ်ငန်းစဉ် (Standard Bench Operating Procedure - SOP)
+--------------------------------------------------------------------------------
+အဆင့် (၁) - PC ပေါ်တွင် start_portal.bat ကို Run as Administrator ဖြင့် ဖွင့်လှစ်ကာ Local Hotspot နှင့် Portal ကို စတင်ပါ။
+အဆင့် (၂) - FRP ကျနေသော ဖုန်းကို Hotspot သို့ ချိတ်ဆက်ပါ (Captive Portal Sign-in ဝင်းဒိုး အလိုအလျောက် ပွင့်လာမည်)။
+အဆင့် (၃) - စနစ်က ဖုန်း၏ Brand နှင့် Version ကို Auto-Detect သိရှိပြီး ထိပ်ဆုံးတွင် အကောင်းဆုံး Smart Recommended Paths (Rank #1, #2, #3) ကို ဖော်ပြပေးမည်။
+အဆင့် (၄) - Settings သို့မဟုတ် OEM App Store မှတစ်ဆင့် Activity Launcher သွင်းယူ၍ ကျော်လွှားပါ (သို့မဟုတ် Engine 12 Playbook အတိုင်း အဆင့်ဆင့် လိုက်လုပ်ပါ)။
+အဆင့် (၅) - UI နည်းလမ်း ပိတ်ထားပါက Emergency Dialer မှတစ်ဆင့် Engine 11 Diag Codes ရိုက်ကာ PC Tool / ADB Setup Bypass ဖြင့် အပြီးသတ် ဖြေရှင်းပါ။
+================================================================================
