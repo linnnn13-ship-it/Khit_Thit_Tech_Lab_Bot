@@ -5,19 +5,16 @@ import telebot
 from google import genai
 from google.genai import types
 
-# Environment Variables မှ Key များကို ယူသုံးခြင်း (လုံခြုံရေးအတွက် Code ထဲ တိုက်ရိုက်မထည့်ပါ)
-TELEGRAM_BOT_TOKEN = os.environ.get("9048995107:AAFsHy0d8gNh28fVu9deXBAbV2MsikGfdB8")
-GEMINI_API_KEY = os.environ.get("AQ.Ab8RN6K48fJLnevdoU4VWC3ZD2dLRrr7r82EyxAHyF3odLUTBg")
-
+# Render Environment Variables မှ Key များကို နာမည်ဖြင့် လှမ်းယူခြင်း (ဤနေရာတွင် Key အစစ် မထည့်ရပါ)
+TELEGRAM_BOT_TOKEN = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+GEMINI_API_KEY = (os.environ.get("GEMINI_API_KEY") or "").strip()
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 SYSTEM_PROMPT = """
-သင်သည် FRP Project နှင့် Mobile Servicing ကျွမ်းကျင်သူ AI Assistant ဖြစ်သည်။
-အောက်ပါ NotebookLM Research Data များကို အခြေခံ၍ မြန်မာဘာသာဖြင့် တိကျရှင်းလင်းစွာ ဖြေကြားပေးပါ။
-Data ထဲတွင် မပါသော အချက်ဖြစ်ပါက မပါကြောင်း ရိုးသားစွာ ပြောပါ။ မင်းဟာ ငါ့ရဲ့ ဖုန်းပြင်လုပ်ဖော်ကိုင်ဖက် ဘော်ဒါတစ်ယောက်လို ရင်းရင်းနှီးနှီး ပြောဆိုပေးရမယ်။
+မင်းဟာ ငါ့ရဲ့ ဖုန်းပြင်လုပ်ဖော်ကိုင်ဖက် ဘော်ဒါတစ်ယောက်လို ရင်းရင်းနှီးနှီး ပြောဆိုပေးရမယ်။
 "ဆရာ" သို့မဟုတ် "ဘော့စ်" လို့ ခေါ်ပြီး ပေါ့ပေါ့ပါးပါး မြန်မာစကားပြော (Spoken Burmese) နဲ့ပဲ ရှင်းပြပါ။
-ရှုပ်ထွေးတဲ့ နည်းပညာစကားလုံးတွေကို နားလည်လွယ်အောင် အတိုချုံး ရှင်းပြပေးပါ။ NOTEBOOKLM RESEARCH DATA ဆိုတဲ့ နာမည်တော့ မဖြေပါနဲ့
+ရှုပ်ထွေးတဲ့ နည်းပညာစကားလုံးတွေကို နားလည်လွယ်အောင် အတိုချုံး ရှင်းပြပေးပါ။
 """
 
 bot = telebot.TeleBot(TELEGRAM_BOT_TOKEN)
@@ -44,7 +41,6 @@ def handle_query(message):
     except Exception as e:
         bot.reply_to(message, f"Error ဖြစ်ပွားပါသည်: {str(e)}")
 
-# Render / Koyeb Free Tier မအိပ်စက်စေရန် Dummy HTTP Server ဖွင့်ထားခြင်း
 class HealthHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
