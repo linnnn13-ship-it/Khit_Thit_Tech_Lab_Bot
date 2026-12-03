@@ -9,13 +9,13 @@ from google.genai import types
 TELEGRAM_BOT_TOKEN = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
 GEMINI_API_KEY = (os.environ.get("GEMINI_API_KEY") or "").strip()
 
-# GitHub ပေါ်တွင် တင်ထားသော Data.txt ဖိုင်ကို ဖတ်ယူခြင်း
-RESEARCH_FILE = "Data.txt"
+# GitHub ပေါ်တွင် တင်ထားသော full.txt ဖိုင်ကို ဖတ်ယူခြင်း
+RESEARCH_FILE = "full.txt"
 if os.path.exists(RESEARCH_FILE):
     with open(RESEARCH_FILE, "r", encoding="utf-8") as f:
         RESEARCH_DATA = f.read()
 else:
-    RESEARCH_DATA = "Data.txt ဖိုင်ကို ရှာမတွေ့ပါ။"
+    RESEARCH_DATA = "full.txt ဖိုင်ကို ရှာမတွေ့ပါ။"
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
@@ -34,7 +34,7 @@ bot = telebot.TeleBot(TELEGRAM_BOT_TOKEN)
 
 @bot.message_handler(commands=['start', 'help'])
 def send_welcome(message):
-    bot.reply_to(message, "မင်္ဂလာပါ ဘော့စ်! Data.txt နဲ့ ချိတ်ဆက်ပြီးသား ၂၄ နာရီ Bot အဆင်သင့်ဖြစ်ပါပြီ။")
+    bot.reply_to(message, "မင်္ဂလာပါ ဘော့စ်! full.txt နဲ့ ချိတ်ဆက်ပြီးသား ၂၄ နာရီ Bot အဆင်သင့်ဖြစ်ပါပြီ။")
 
 @bot.message_handler(func=lambda message: True)
 def handle_query(message):
@@ -58,7 +58,7 @@ class HealthHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
         self.end_headers()
-        self.wfile.write(b"Bot is running 24/7 with Data.txt!")
+        self.wfile.write(b"Bot is running 24/7 with full.txt!")
 
 def run_web_server():
     port = int(os.environ.get("PORT", 8080))
